@@ -1,5 +1,49 @@
 [
   {
+    "id": "zhao2027bergeturantype",
+    "year": 2027,
+    "status": "published",
+    "title": "On Turán-type problems for Berge matchings",
+    "authors": [
+      "Xiamiao Zhao",
+      "Zixuan Yang",
+      "Yichen Wang",
+      "Yuhang Bai",
+      "Junpeng Zhou"
+    ],
+    "venue": "Discrete Mathematics 350(3), 115540 (2027)",
+    "overview": {
+      "en": "Studies Turán problems for Berge matchings together with other forbidden hypergraphs, including Berge bipartite graphs. The earlier combined manuscript is available as arXiv:2510.05422v1; the later version corresponds to the separately published matching-number paper.",
+      "zh": "研究同时禁用 Berge 匹配与其他超图时的 Turán 极值问题，包括 Berge 二部图情形。早期合并稿见 arXiv:2510.05422v1，后续版本对应另一篇独立发表的匹配数论文。"
+    },
+    "journal": "https://doi.org/10.1016/j.disc.2026.115540",
+    "journal_name": "Discrete Mathematics",
+    "volume": "350",
+    "number": "3",
+    "pages": "115540",
+    "doi": "10.1016/j.disc.2026.115540",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:Y0pCki6q_DkC",
+    "scholarRecords": [
+      {
+        "title": "On Turán-type problems for Berge matchings",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:Y0pCki6q_DkC"
+      }
+    ],
+    "bibtex": "@article{zhao2027bergeturantype,\n  author = {Xiamiao Zhao and Zixuan Yang and Yichen Wang and Yuhang Bai and Junpeng Zhou},\n  title = {On Tur\\'{a}n-type problems for {Berge} matchings},\n  year = {2027},\n  journal = {Discrete Mathematics},\n  volume = {350},\n  number = {3},\n  pages = {115540},\n  doi = {10.1016/j.disc.2026.115540},\n  url = {https://doi.org/10.1016/j.disc.2026.115540}\n}",
+    "verifiedAt": "2026-12-01",
+    "relatedPreprint": {
+      "url": "https://arxiv.org/abs/2510.05422v1",
+      "arxiv": "2510.05422",
+      "version": 1,
+      "kind": "earlier-combined-manuscript"
+    },
+    "sources": [
+      "https://api.crossref.org/works/10.1016/j.disc.2026.115540",
+      "https://arxiv.org/abs/2510.05422v1",
+      "https://www.sciencedirect.com/science/article/pii/S0012365X26005649"
+    ]
+  },
+  {
     "id": "wang2027bergematchings",
     "year": 2027,
     "status": "published",
@@ -28,10 +72,6 @@
       {
         "title": "The Turán number of Berge matchings",
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:UebtZRa9Y70C"
-      },
-      {
-        "title": "On Turán-type problems for Berge matchings",
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:Y0pCki6q_DkC"
       }
     ],
     "bibtex": "@article{wang2027bergematchings,\n  author = {Yichen Wang and Zixuan Yang and Xiamiao Zhao and Yuhang Bai and Junpeng Zhou},\n  title = {The Tur\\'{a}n number of Berge matchings},\n  year = {2027},\n  journal = {Discrete Mathematics},\n  volume = {350},\n  number = {1},\n  pages = {115403},\n  doi = {10.1016/j.disc.2026.115403},\n  url = {https://doi.org/10.1016/j.disc.2026.115403}\n}"
@@ -188,7 +228,14 @@
       "en": "A collaborative study of single-cell cross-modality translation using dual-aligned variational autoencoders and data augmentation.",
       "zh": "关于单细胞跨模态转换的合作研究，采用双重对齐变分自编码器与数据增强方法。"
     },
-    "bibtex": "@article{cao2024scbutterfly,\n  author = {Yichuan Cao and Xiamiao Zhao and Songming Tang and Qun Jiang and Sijie Li and Siyu Li and Shengquan Chen},\n  title = {scButterfly: a versatile single-cell cross-modality translation method via dual-aligned variational autoencoders},\n  year = {2024},\n  journal = {Nature Communications},\n  volume = {15},\n  pages = {2973},\n  doi = {10.1038/s41467-024-47418-x},\n  url = {https://doi.org/10.1038/s41467-024-47418-x}\n}"
+    "bibtex": "@article{cao2024scbutterfly,\n  author = {Yichuan Cao and Xiamiao Zhao and Songming Tang and Qun Jiang and Sijie Li and Siyu Li and Shengquan Chen},\n  title = {scButterfly: a versatile single-cell cross-modality translation method via dual-aligned variational autoencoders},\n  year = {2024},\n  journal = {Nature Communications},\n  volume = {15},\n  pages = {2973},\n  doi = {10.1038/s41467-024-47418-x},\n  url = {https://doi.org/10.1038/s41467-024-47418-x}\n}",
+    "scholarRecords": [
+      {
+        "title": "scButterfly: a versatile single-cell cross-modality translation method via dual-aligned variational autoencoders",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:mVmsd5A6BfQC"
+      }
+    ],
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:mVmsd5A6BfQC"
   },
   {
     "id": "zhan2026fork",
@@ -262,6 +309,10 @@
       {
         "title": "Turán-good monotonicity thresholds",
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:Wp0gIr-vW9MC"
+      },
+      {
+        "title": "Tur\\'an-good monotonicity thresholds",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:9ZlFYXVOiuMC"
       }
     ]
   },
@@ -639,11 +690,11 @@
       "Xiamiao Zhao",
       "Junpeng Zhou"
     ],
-    "venue": "arXiv:2601.09500 · 2026",
+    "venue": "Withdrawn preprint · arXiv:2601.09500",
     "arxiv": "2601.09500",
     "overview": {
-      "en": "Identifies the unique extremal hypergraph when an edge-critical graph is forbidden as a trace.",
-      "zh": "研究禁用边临界图作为 trace 的超图，并确定相应条件下唯一的极值超图。"
+      "en": "Withdrawn by the authors. The arXiv notice states that its result is covered by Dániel Gerbner’s “On non-degenerate Turán problems for expansions” (European Journal of Combinatorics 124, 104071, 2025). This entry is retained as part of the publication record.",
+      "zh": "作者已撤回此稿。arXiv 撤回说明指出，其结果已被 Dániel Gerbner 的 “On non-degenerate Turán problems for expansions”（European Journal of Combinatorics 124, 104071, 2025）覆盖，此条保留为文献记录。"
     },
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:eQOLeE2rZwMC",
     "scholarRecords": [
@@ -652,7 +703,21 @@
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:eQOLeE2rZwMC"
       }
     ],
-    "bibtex": "@misc{arxiv260109500,\n  author = {Yichen Wang and Xin Cheng and Ervin Gy\\H{o}ri and Yuanpei Wang and Xiamiao Zhao and Junpeng Zhou},\n  title = {Forbidding edge-critical graphs as trace in uniform hypergraphs},\n  year = {2026},\n  eprint = {2601.09500},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2601.09500}\n}"
+    "bibtex": "@misc{arxiv260109500,\n  author = {Yichen Wang and Xin Cheng and Ervin Gy\\H{o}ri and Yuanpei Wang and Xiamiao Zhao and Junpeng Zhou},\n  title = {Forbidding edge-critical graphs as trace in uniform hypergraphs},\n  year = {2026},\n  eprint = {2601.09500},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2601.09500},\n  note = {Withdrawn by the authors on 28 February 2026; result covered by Gerbner, doi:10.1016/j.ejc.2024.104071}\n}",
+    "withdrawn": true,
+    "withdrawnAt": "2026-02-28",
+    "venueZh": "已撤回预印本 · arXiv:2601.09500",
+    "verifiedAt": "2026-12-01",
+    "coveredBy": {
+      "title": "On non-degenerate Turán problems for expansions",
+      "author": "Dániel Gerbner",
+      "doi": "10.1016/j.ejc.2024.104071",
+      "url": "https://doi.org/10.1016/j.ejc.2024.104071"
+    },
+    "sources": [
+      "https://arxiv.org/abs/2601.09500",
+      "https://doi.org/10.1016/j.ejc.2024.104071"
+    ]
   },
   {
     "id": "arxiv260109244",

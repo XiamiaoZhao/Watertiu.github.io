@@ -1,0 +1,1354 @@
+{
+  "papers": [
+    {
+      "doi": "10.1242/jeb.033373",
+      "title": "Wetting properties on nanostructured surfaces of cicada wings",
+      "authors": [
+        "Mingxia Sun",
+        "Gregory S. Watson",
+        "Yongmei Zheng",
+        "Jolanta A. Watson",
+        "Aiping Liang"
+      ],
+      "year": 2009,
+      "journal": "Journal of Experimental Biology",
+      "url": "https://doi.org/10.1242/jeb.033373",
+      "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+      "fulltext_status": "fulltext_read_publisher_pdf",
+      "si_status": "SI linked; not read",
+      "license": null,
+      "notes": "Only two identifiable species rows transcribed. Negative wetting controls; neither reaches 150 degrees. No optical measurement extracted. Values are species means, not replicate counts.",
+      "samples": [
+        {
+          "sample_label": "Chremistica maculata forewing",
+          "origin": "natural",
+          "substrate": "cicada wing",
+          "structure_description": "Disordered protrusions with connected tips (type A).",
+          "structure_tags": [
+            "nanoprotuberances",
+            "disordered"
+          ],
+          "chemistry_description": null,
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Excised remigium; water cleaning; brush cleaning also used.",
+          "source_locator": "p.3151 Table 1; pp.3148-3149 Methods",
+          "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 76.8,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 13.9,
+                "type": "standard_deviation",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 3,
+              "source_locator": "p.3151 Table 1, C. maculata row",
+              "evidence": "CA 76.8 (13.9)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "method": "sessile drop; OCA; ten positions",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "protrusion_diameter",
+              "value": 97,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "97 (5)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_spacing",
+              "value": 92,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "92 (11)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_height",
+              "value": 309,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "309 (24)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "A",
+              "modality": "ESEM",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "caption": "Type A surface morphology.",
+              "sample_match": "species-level match",
+              "license": null
+            },
+            {
+              "figure_label": "Figure 3",
+              "subpanel": "A",
+              "modality": "droplet photograph",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "caption": "Water droplet on type A surface.",
+              "sample_match": "species-level match",
+              "license": null
+            }
+          ]
+        },
+        {
+          "sample_label": "Terpnosia jinpingensis forewing",
+          "origin": "natural",
+          "substrate": "cicada wing",
+          "structure_description": "Ordered protrusions (type D).",
+          "structure_tags": [
+            "nanoprotuberances",
+            "ordered"
+          ],
+          "chemistry_description": null,
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Excised remigium; flowing water cleaning.",
+          "source_locator": "p.3151 Table 1; pp.3148-3149 Methods",
+          "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 146,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 2.6,
+                "type": "standard_deviation",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 3,
+              "source_locator": "p.3151 Table 1, T. jinpingensis row",
+              "evidence": "CA 146.0 (2.6)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "method": "sessile drop; OCA; ten positions",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "protrusion_diameter",
+              "value": 141,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "141 (5)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_spacing",
+              "value": 46,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "46 (4)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_height",
+              "value": 391,
+              "unit": "nm",
+              "source_locator": "p.3151 Table 1",
+              "evidence": "391 (24)",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "D",
+              "modality": "ESEM",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "caption": "Type D surface morphology.",
+              "sample_match": "species-level match",
+              "license": null
+            },
+            {
+              "figure_label": "Figure 3",
+              "subpanel": "D",
+              "modality": "droplet photograph",
+              "source_url": "https://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+              "caption": "Water droplet on type D surface.",
+              "sample_match": "species-level match",
+              "license": null
+            }
+          ]
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1242%2Fjeb.033373",
+      "metadata_verified": true,
+      "canonical_title": "Wetting properties on nanostructured surfaces of cicada wings"
+    },
+    {
+      "doi": "10.1021/cm903831c",
+      "title": "Photo-Controlled Wettability Switching by Conformal Coating of Nanoscale Topographies with Ultrathin Oxide Films",
+      "authors": [
+        "Jari Malm",
+        "Elina Sahramo",
+        "Maarit Karppinen",
+        "Robin H. A. Ras"
+      ],
+      "year": 2010,
+      "journal": "Chemistry of Materials",
+      "url": "https://doi.org/10.1021/cm903831c",
+      "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+      "fulltext_status": "fulltext_read_author_hosted_publisher_pdf",
+      "si_status": "not located",
+      "license": null,
+      "notes": "Full PDF read directly in memory. Optical spectra exist but no numerical transmittance digitized. UV states are repeated conditions on a material variant, not independent samples. Pillar height/gap quoted as background are excluded; only own SEM diameter retained.",
+      "samples": [
+        {
+          "sample_label": "Pomponia intermedia pristine wing",
+          "origin": "natural",
+          "substrate": "cicada wing",
+          "structure_description": "Wax-covered pillar array.",
+          "structure_tags": [
+            "nanopillars",
+            "natural_wax"
+          ],
+          "chemistry_description": "Natural cuticle and wax.",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Acetone/water ultrasonic cleaning.",
+          "source_locator": "pp.3350-3351",
+          "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 160,
+              "unit": "degree",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.3351 Results; Figure 3a",
+              "evidence": "about 160°",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "method": "CAM 200",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "pillar_top_diameter",
+              "value": 60,
+              "unit": "nm",
+              "source_locator": "p.3350",
+              "evidence": "60 nm",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 1",
+              "subpanel": "b",
+              "modality": "SEM",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "caption": "Pristine wing pillars.",
+              "sample_match": "explicit match",
+              "license": null
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": null,
+              "modality": "transmission spectra",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "caption": "Pristine and coated wing spectra.",
+              "sample_match": "legend match",
+              "license": null
+            }
+          ]
+        },
+        {
+          "sample_label": "Pomponia intermedia wing, 20 Al2O3 + 100 ZnO ALD cycles",
+          "origin": "natural_modified",
+          "substrate": "cicada wing",
+          "structure_description": "Conformally coated pillars.",
+          "structure_tags": [
+            "nanopillars",
+            "conformal_oxide"
+          ],
+          "chemistry_description": "Al2O3 seed and ZnO.",
+          "fluorinated": false,
+          "modifier": "Al2O3/ZnO",
+          "fabrication_description": "20 Al2O3 cycles then 100 ZnO cycles at 120°C.",
+          "source_locator": "pp.3350-3351",
+          "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 132,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "as deposited",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.3351 Results; Figure 3a",
+              "evidence": "132°",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "method": "CAM 200",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 14,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "after 60 min of 350 nm UV",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.3351 Results; Figure 3a",
+              "evidence": "14°",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "method": "CAM 200",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "coated_pillar_top_diameter",
+              "value": 100,
+              "unit": "nm",
+              "source_locator": "p.3351",
+              "evidence": "100 nm",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "inorganic_film_thickness",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "p.3351 SEM estimate",
+              "evidence": "20 nm",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 1",
+              "subpanel": "c",
+              "modality": "SEM",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "caption": "Coated pillars.",
+              "sample_match": "explicit cycle match",
+              "license": null
+            },
+            {
+              "figure_label": "Figure 3",
+              "subpanel": "b,c",
+              "modality": "droplet photograph",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "caption": "Coated wing before/after UV.",
+              "sample_match": "explicit cycle match",
+              "license": null
+            }
+          ]
+        },
+        {
+          "sample_label": "Planar glass, 100 ZnO ALD cycles",
+          "origin": "synthetic_control",
+          "substrate": "soda lime glass",
+          "structure_description": "Planar oxide film.",
+          "structure_tags": [
+            "planar_control"
+          ],
+          "chemistry_description": "ZnO film.",
+          "fluorinated": false,
+          "modifier": "ZnO",
+          "fabrication_description": "100-cycle planar ZnO reference.",
+          "source_locator": "p.3351 planar comparison",
+          "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 103,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "before UV",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.3351 planar comparison",
+              "evidence": "103°",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "method": "CAM 200",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 69,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "after UV",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.3351 planar comparison",
+              "evidence": "69°",
+              "source_url": "https://users.aalto.fi/~rras/publications/17.pdf",
+              "method": "CAM 200",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [],
+          "figures": []
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1021%2Fcm903831c",
+      "metadata_verified": true,
+      "canonical_title": "Photo-Controlled Wettability Switching by Conformal Coating of Nanoscale Topographies with Ultrathin Oxide Films"
+    },
+    {
+      "doi": "10.1088/1748-3182/6/2/026003",
+      "title": "A study of the anti-reflection efficiency of natural nano-arrays of varying sizes",
+      "authors": [
+        "Mingxia Sun",
+        "Aiping Liang",
+        "Yongmei Zheng",
+        "Gregory S. Watson",
+        "Jolanta A. Watson"
+      ],
+      "year": 2011,
+      "journal": "Bioinspiration & Biomimetics",
+      "url": "https://doi.org/10.1088/1748-3182/6/2/026003",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/21464519/",
+      "fulltext_status": "abstract_only_original_abstract_via_PubMed_search_index",
+      "si_status": "not inspected",
+      "license": null,
+      "notes": "Original abstract read. Across-species ranges cannot be assigned to individual samples; no sample rows created. Full paper and specimen table required.",
+      "samples": [],
+      "metadata_source": "https://api.crossref.org/works/10.1088%2F1748-3182%2F6%2F2%2F026003",
+      "metadata_verified": true,
+      "canonical_title": "A study of the anti-reflection efficiency of natural nano-arrays of varying sizes"
+    },
+    {
+      "doi": "10.1371/journal.pone.0035056",
+      "title": "Influence of Cuticle Nanostructuring on the Wetting Behaviour/States on Cicada Wings",
+      "authors": [
+        "Mingxia Sun",
+        "Aiping Liang",
+        "Gregory S. Watson",
+        "Jolanta A. Watson",
+        "Yongmei Zheng",
+        "Jie Ju",
+        "Lei Jiang"
+      ],
+      "year": 2012,
+      "journal": "PLOS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0035056",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+      "fulltext_status": "fulltext_read_publisher_html_and_pdf",
+      "si_status": "SI captions read; SI image files not inspected",
+      "license": "Creative Commons Attribution (version not specified in article)",
+      "notes": "Fresh/dry comparison retained. Optical transmission not reported here. CAH is advancing minus receding angle, not sliding angle. PDF text corrupts micro-units; publisher HTML confirms microlitres and micronewtons. Fresh and dried 2010 forewing states are paired material conditions. This merged record is not an independent biological sample count; physical specimen count is unknown.",
+      "samples": [
+        {
+          "sample_label": "Cryptotympana atrata forewing paired fresh/dry record",
+          "origin": "natural_paired_conditions",
+          "substrate": "cicada wing",
+          "structure_description": "Paired fresh/dry forewing conditions; condition-specific structure and chemistry are retained in condition_details.",
+          "structure_tags": [
+            "nanocones",
+            "natural_wax"
+          ],
+          "chemistry_description": "Condition-specific chemistry is retained in condition_details.",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Paired conditions; original preparation descriptions are retained in condition_details.",
+          "source_locator": "Results, Surface morphology and wettability; Methods; Table 1; Methods",
+          "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 147.4,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 6.4,
+                "type": "standard_deviation",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 3,
+              "source_locator": "Results, Surface morphology and wettability; Figure S1",
+              "evidence": "147.4 ± 6.4°",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "method": "OCA 20 sessile drop; ambient",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "fresh",
+              "original_sample_label": "Cryptotympana atrata fresh forewing, collected 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "property": "water_adhesion_force",
+              "value": 106.3,
+              "unit": "uN",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results, Surface CA hysteresis and adhesive force",
+              "evidence": "106.3 µN",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "method": "DCAT 11 detachment measurement",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "fresh",
+              "original_sample_label": "Cryptotympana atrata fresh forewing, collected 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 137.9,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 1.9,
+                "type": "standard_deviation",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 3,
+              "source_locator": "Table 1, C. atrata 25.8.2010",
+              "evidence": "137.9 (1.9)",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "method": "OCA 20 sessile drop; ambient",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "property": "water_adhesion_force",
+              "value": 170,
+              "unit": "uN",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 1, C. atrata 25.8.2010",
+              "evidence": "170.0",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "method": "DCAT 11 detachment measurement",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "property": "contact_angle_hysteresis",
+              "value": 1.5,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "advancing minus receding contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Table 1, C. atrata 25.8.2010",
+              "evidence": "1.5",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "protrusion_diameter",
+              "value": 85,
+              "unit": "nm",
+              "source_locator": "Table 1, 25.8.2010",
+              "evidence": "85 (5)",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_spacing",
+              "value": 90,
+              "unit": "nm",
+              "source_locator": "Table 1, 25.8.2010",
+              "evidence": "90 (8)",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_height",
+              "value": 462,
+              "unit": "nm",
+              "source_locator": "Table 1, 25.8.2010",
+              "evidence": "462 (34)",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure S1",
+              "subpanel": null,
+              "modality": "droplet photograph",
+              "source_url": "https://doi.org/10.1371/journal.pone.0035056.s001",
+              "caption": "Fresh 2010 wing droplet image.",
+              "sample_match": "caption match only; image not inspected",
+              "license": "Creative Commons Attribution",
+              "condition": "fresh",
+              "original_sample_label": "Cryptotympana atrata fresh forewing, collected 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "A-G",
+              "modality": "droplet photograph",
+              "source_url": "https://doi.org/10.1371/journal.pone.0035056.g002",
+              "caption": "Droplets hanging on dried 2010 wing.",
+              "sample_match": "explicit collection-date match",
+              "license": "Creative Commons Attribution",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "figure_label": "Figure 1",
+              "subpanel": "D(i), D(ii); whole original retained",
+              "modality": "SEM with contact-angle performance insets",
+              "source_url": "https://journals.plos.org/plosone/article/figure/image?download=&id=10.1371%2Fjournal.pone.0035056.g001&size=original",
+              "figure_url": "https://doi.org/10.1371/journal.pone.0035056.g001",
+              "article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "source_locator": "Figure 1 caption; original TIFF link on publisher article",
+              "caption": "SEM images of four species of cicada wing surfaces. (A) Leptopsalta bifuscata; (B) Aola bindusara; (C) Meimuna opalifer; (D) Cryptotympana atrata. The insets are the optical images of water droplets on the wing surfaces. Subsections (i) show a top view and (ii) show a 30° inclined view of the wing membranes.",
+              "sample_match": "species_level_only: caption explicitly identifies panel D as Cryptotympana atrata; collection year, fresh/dry state and physical wing identity are not established",
+              "license": "Creative Commons Attribution (article copyright statement; version unspecified)",
+              "license_source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "license_evidence": "Article copyright paragraph states Creative Commons Attribution License.",
+              "original_path": "images/original/pone0035056_fig1_original.tiff",
+              "width_px": 1051,
+              "height_px": 1778,
+              "role": "unmatched_morphology_candidate",
+              "model_input_allowed": false,
+              "condition": "condition_unresolved",
+              "original_sample_label": "Cryptotympana atrata; Figure 1D; state/date unresolved",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry",
+              "association_level": "species_level_only",
+              "physical_specimen_match": null,
+              "review_status": "needs_human_review",
+              "asset_status": "local_original_file",
+              "contains_performance_label_insets": true,
+              "requires_sem_panel_crop_before_model_input": true,
+              "sha256": "17c3aae8888603d187aa4d47ff6fc9610c829caa7b9a392cd8b5b7f136785876",
+              "notes": "Unmodified publisher TIFF downloaded from observed original-image hyperlink and visually inspected. Whole composite contains contact-angle labels/insets; it must not enter model inputs without approved SEM-only cropping and sample/state review. No new performance value was extracted."
+            }
+          ],
+          "sample_entity_type": "reported_material_or_paired_condition",
+          "physical_specimen_count": null,
+          "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry",
+          "notes": "Fresh and dried 2010 forewing states are paired material conditions. This merged record is not an independent biological sample count; physical specimen count is unknown.",
+          "condition_details": [
+            {
+              "origin": "natural",
+              "substrate": "cicada wing",
+              "structure_description": "Conical wing protrusions; fresh dimensions not separately resolved.",
+              "structure_tags": [
+                "nanocones",
+                "natural_wax"
+              ],
+              "chemistry_description": "Natural wing cuticle.",
+              "fluorinated": null,
+              "modifier": null,
+              "fabrication_description": "Fresh forewing, collected 2010.",
+              "source_locator": "Results, Surface morphology and wettability; Methods",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "condition": "fresh",
+              "original_sample_label": "Cryptotympana atrata fresh forewing, collected 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            },
+            {
+              "origin": "natural",
+              "substrate": "cicada wing",
+              "structure_description": "Conical protrusions.",
+              "structure_tags": [
+                "nanocones",
+                "natural_wax"
+              ],
+              "chemistry_description": "Aged natural wing cuticle.",
+              "fluorinated": null,
+              "modifier": null,
+              "fabrication_description": "Natural drying for over three months; rinsed remigium.",
+              "source_locator": "Table 1; Methods",
+              "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035056",
+              "condition": "dry_after_more_than_three_months",
+              "original_sample_label": "Cryptotympana atrata dry forewing, collected 25 August 2010",
+              "dependence_group": "10.1371/journal.pone.0035056::C_atrata_2010_fresh_dry"
+            }
+          ]
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0035056",
+      "metadata_verified": true,
+      "canonical_title": "Influence of Cuticle Nanostructuring on the Wetting Behaviour/States on Cicada Wings"
+    },
+    {
+      "doi": "10.1073/pnas.1210770110",
+      "title": "Self-cleaning of superhydrophobic surfaces by self-propelled jumping condensate",
+      "authors": [
+        "Katrina M. Wisdom",
+        "Jolanta A. Watson",
+        "Xiaopeng Qu",
+        "Fangjie Liu",
+        "Gregory S. Watson",
+        "Chuan-Hua Chen"
+      ],
+      "year": 2013,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "url": "https://doi.org/10.1073/pnas.1210770110",
+      "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf",
+      "fulltext_status": "fulltext_read_author_hosted_publisher_pdf",
+      "si_status": "SI linked in paper; not read",
+      "license": null,
+      "notes": "No optical transmission value extracted. Contact-angle range is spatial variation within a named species; it is not expanded into independent samples.",
+      "samples": [
+        {
+          "sample_label": "Psaltoda claripennis wing membrane",
+          "origin": "natural",
+          "substrate": "cicada wing",
+          "structure_description": "Hexagonal wax-covered capped cones.",
+          "structure_tags": [
+            "nanocones",
+            "natural_wax"
+          ],
+          "chemistry_description": "Hydrophobic natural wax on cuticle.",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": null,
+          "source_locator": "p.7992, Model Surfaces and Particles",
+          "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": [
+                148,
+                168
+              ],
+              "unit": "degree",
+              "qualifier": "range_across_wing_locations",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "apparent contact angle; individual location values unresolved",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.7992, Model Surfaces and Particles",
+              "evidence": "between 148° and 168°",
+              "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "protrusion_spacing",
+              "value": 200,
+              "unit": "nm",
+              "source_locator": "p.7992",
+              "evidence": "~200 nm",
+              "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_height",
+              "value": 200,
+              "unit": "nm",
+              "source_locator": "p.7992",
+              "evidence": "~200 nm",
+              "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "apex_radius_of_curvature",
+              "value": [
+                25,
+                45
+              ],
+              "unit": "nm",
+              "source_locator": "p.7992",
+              "evidence": "25–45 nm",
+              "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 1",
+              "subpanel": "B",
+              "modality": "AFM",
+              "source_url": "https://uphyl.pratt.duke.edu/pubs/Wisdom_13_Self-Cleaning.pdf",
+              "caption": "Wing surface nanostructure.",
+              "sample_match": "species-level match",
+              "license": null
+            }
+          ]
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1073%2Fpnas.1210770110",
+      "metadata_verified": true,
+      "canonical_title": "Self-cleaning of superhydrophobic surfaces by self-propelled jumping condensate"
+    },
+    {
+      "doi": "10.1063/1.4889849",
+      "title": "A two-in-one superhydrophobic and anti-reflective nanodevice in the grey cicada Cicada orni (Hemiptera)",
+      "authors": [
+        "Louis Dellieu",
+        "Michaël Sarrazin",
+        "Priscilla Simonis",
+        "Olivier Deparis",
+        "Jean Pol Vigneron"
+      ],
+      "year": 2014,
+      "journal": "Journal of Applied Physics",
+      "url": "https://doi.org/10.1063/1.4889849",
+      "source_url": "https://arxiv.org/pdf/1406.7436",
+      "fulltext_status": "fulltext_read_arxiv_v2_author_manuscript",
+      "si_status": "not located",
+      "license": null,
+      "notes": "Author manuscript identifies published version. Natural wing is near-superhydrophobic, CA146°, not ≥150°. T≈100% is a textual visible-range description, not a precise band average. Oil-control decrease is not converted into an absolute T. Untreated and oil-immersed wings are grouped as dependent material conditions. This merged record is not an independent biological sample count; physical specimen count and exact specimen identity are unresolved.",
+      "samples": [
+        {
+          "sample_label": "Cicada orni paired untreated/oil condition record",
+          "origin": "natural_paired_conditions",
+          "substrate": "cicada wing",
+          "structure_description": "Paired untreated/oil optical conditions; condition-specific structure and chemistry are retained in condition_details.",
+          "structure_tags": [
+            "capped_nanocones",
+            "hexagonal_array",
+            "index_matching_control"
+          ],
+          "chemistry_description": "Condition-specific chemistry is retained in condition_details.",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Paired conditions; original preparation descriptions are retained in condition_details.",
+          "source_locator": "Sections II, III.A, IV.A; Figures 2,5,8; Section III.A; Figure 5b",
+          "source_url": "https://arxiv.org/pdf/1406.7436",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 146,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "natural untreated wing",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section IV.A; Figure 8",
+              "evidence": "146°",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "method": "reported droplet image; detailed static-angle protocol not given",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "property": "transmittance",
+              "value": 100,
+              "unit": "%",
+              "qualifier": "approximately; textual near-100 statement",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "visible spectrum; endpoints unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section III.A; Figure 5b",
+              "evidence": "almost 100%",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "method": "normal incidence; integrating-sphere spectrophotometry",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "property": "reflectance",
+              "value": 1,
+              "unit": "%",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "measured wing reflection; weak-signal accuracy limited",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section III.B; Figure 7 discussion",
+              "evidence": "about 1%",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "property": "transmittance_decrease",
+              "value": 6,
+              "unit": "%",
+              "qualifier": "decrease magnitude; relative-percent vs percentage-points unresolved",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "relative to untreated wing; visible range unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section III.A; Figure 5b",
+              "evidence": "transmission drop of 6%",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "method": "normal incidence spectrophotometry",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "condition": "immersed_in_index_matching_oil",
+              "original_sample_label": "Cicada orni wing immersed in index-matching oil",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "cone_base_radius",
+              "value": 85,
+              "unit": "nm",
+              "source_locator": "Section II; Figure 3a",
+              "evidence": "R≈85 nm",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "scale": "nano",
+              "parameter": "cone_height",
+              "value": 160,
+              "unit": "nm",
+              "source_locator": "Section II; Figure 3a",
+              "evidence": "h≈160 nm",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "scale": "nano",
+              "parameter": "cap_radius",
+              "value": 40,
+              "unit": "nm",
+              "source_locator": "Section II; Figure 3a",
+              "evidence": "r≈40 nm",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "scale": "nano",
+              "parameter": "protrusion_height",
+              "value": 200,
+              "unit": "nm",
+              "source_locator": "Section II; Figure 3a",
+              "evidence": "H≈200 nm",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "scale": "nano",
+              "parameter": "lattice_parameter",
+              "value": 173,
+              "unit": "nm",
+              "source_locator": "Section II; Figure 3a",
+              "evidence": "a0≈173 nm",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "a,b",
+              "modality": "SEM",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "caption": "Hexagonal capped-cone morphology.",
+              "sample_match": "explicit specimen match",
+              "license": null,
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "b",
+              "modality": "transmission spectra",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "caption": "Untreated and oil-immersed wing.",
+              "sample_match": "explicit legend match",
+              "license": null,
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "figure_label": "Figure 8",
+              "subpanel": null,
+              "modality": "droplet photograph",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "caption": "Wing contact angle.",
+              "sample_match": "explicit wing match",
+              "license": null,
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "b",
+              "modality": "transmission spectra",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "caption": "Oil-filled wing control.",
+              "sample_match": "explicit legend match",
+              "license": null,
+              "condition": "immersed_in_index_matching_oil",
+              "original_sample_label": "Cicada orni wing immersed in index-matching oil",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_paired_condition",
+          "physical_specimen_count": null,
+          "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil",
+          "notes": "Untreated and oil-immersed wings are grouped as dependent material conditions. This merged record is not an independent biological sample count; physical specimen count and exact specimen identity are unresolved.",
+          "condition_details": [
+            {
+              "origin": "natural",
+              "substrate": "cicada wing",
+              "structure_description": "Hexagonal truncated cones with hemispherical tips.",
+              "structure_tags": [
+                "capped_nanocones",
+                "hexagonal_array"
+              ],
+              "chemistry_description": "Chitin-like wing material.",
+              "fluorinated": null,
+              "modifier": null,
+              "fabrication_description": "Specimen captured at Alès, France.",
+              "source_locator": "Sections II, III.A, IV.A; Figures 2,5,8",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "untreated_free_standing",
+              "original_sample_label": "Cicada orni free-standing untreated wing",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            },
+            {
+              "origin": "natural_modified_control",
+              "substrate": "cicada wing",
+              "structure_description": "Wing nanoarray voids filled by oil.",
+              "structure_tags": [
+                "index_matching_control"
+              ],
+              "chemistry_description": "Commercial refractive-index oil.",
+              "fluorinated": null,
+              "modifier": "index-matching oil, refractive index 1.56",
+              "fabrication_description": "Oil immersion.",
+              "source_locator": "Section III.A; Figure 5b",
+              "source_url": "https://arxiv.org/pdf/1406.7436",
+              "condition": "immersed_in_index_matching_oil",
+              "original_sample_label": "Cicada orni wing immersed in index-matching oil",
+              "dependence_group": "10.1063/1.4889849::C_orni_untreated_oil"
+            }
+          ]
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1063%2F1.4889849",
+      "metadata_verified": true,
+      "canonical_title": "A two-in-one superhydrophobic and anti-reflective nanodevice in the grey cicada <i>Cicada orni</i> (Hemiptera)"
+    },
+    {
+      "doi": "10.1021/acsami.5b08743",
+      "title": "Cicada-Wing-Inspired Self-Cleaning Antireflection Coatings on Polymer Substrates",
+      "authors": [
+        "Ying-Chu Chen",
+        "Zhe-Sheng Huang",
+        "Hongta Yang"
+      ],
+      "year": 2015,
+      "journal": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.5b08743",
+      "source_url": "https://pubs.acs.org/doi/10.1021/acsami.5b08743",
+      "fulltext_status": "abstract_only_publisher_search_index; direct_page_403",
+      "si_status": "not inspected",
+      "license": null,
+      "notes": "Publisher abstract read from indexed primary page. No sample-resolved numeric values obtained; paper-only candidate.",
+      "samples": [],
+      "metadata_source": "https://api.crossref.org/works/10.1021%2Facsami.5b08743",
+      "metadata_verified": true,
+      "canonical_title": "Cicada-Wing-Inspired Self-Cleaning Antireflection Coatings on Polymer Substrates"
+    },
+    {
+      "doi": "10.1016/j.apsusc.2016.06.049",
+      "title": "Limiting hydrophobic behavior and reflectance response of dragonfly and damselfly wings",
+      "authors": [
+        "Swati Nawami Aideo",
+        "Dambarudhar Mohanta"
+      ],
+      "year": 2016,
+      "journal": "Applied Surface Science",
+      "url": "https://doi.org/10.1016/j.apsusc.2016.06.049",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0169433216312764",
+      "fulltext_status": "abstract_only_publisher_search_index; direct_page_403",
+      "si_status": "not inspected",
+      "license": null,
+      "notes": "Publisher abstract read. Reported range pools wing regions and species; no identifiable region-level numeric rows. Full text needed.",
+      "samples": [],
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.apsusc.2016.06.049",
+      "metadata_verified": true,
+      "canonical_title": "Limiting hydrophobic behavior and reflectance response of dragonfly and damselfly wings"
+    },
+    {
+      "doi": "10.1021/acsanm.9b02301",
+      "title": "Dragonfly-Wing-Inspired Inclined Irregular Conical Structures for Broadband Omnidirectional Antireflection Coatings",
+      "authors": [
+        "Chen-Yu Chien",
+        "Yu-Han Chen",
+        "Ru-Yu Chen",
+        "Hongta Yang"
+      ],
+      "year": 2020,
+      "journal": "ACS Applied Nano Materials",
+      "url": "https://doi.org/10.1021/acsanm.9b02301",
+      "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+      "fulltext_status": "fulltext_read_university_hosted_publisher_pdf; direct_download_in_memory",
+      "si_status": "SI description read; SI not retrieved",
+      "license": "ACS Free to Read notice in PDF; scope/expiry requires verification",
+      "notes": "Issue year2020; online2019. Optical plots precede fluorosilane discussion; their chemical-state match is not proven, so numerical T is not transferred to modified samples. No plot digitization.",
+      "samples": [
+        {
+          "sample_label": "Fluorosilane-modified PET, 7.5 min O2/Ar RIE cones",
+          "origin": "synthetic_bioinspired",
+          "substrate": "PET",
+          "structure_description": "Random inclined cones.",
+          "structure_tags": [
+            "inclined_nanocones",
+            "random_array"
+          ],
+          "chemistry_description": "Fluorosilane surface.",
+          "fluorinated": true,
+          "modifier": "(tridecafluoro-1,1,2,2-tetrahydrooctyl)trichlorosilane",
+          "fabrication_description": "Colloidal mask; RIE7.5 min; HF removal; silanization.",
+          "source_locator": "pp.792,794; Figures 4d,8",
+          "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 152,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 2,
+                "type": "reported_plus_minus_unspecified",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "p.794; Figure 8a",
+              "evidence": "152 ± 2°",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+              "method": "KRÜSS G10; ten positions",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 5,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "minimum for 7.5 min etch",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "p.794; Figure 8b",
+              "evidence": "5°",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "cone_height",
+              "value": [
+                100,
+                200
+              ],
+              "unit": "nm",
+              "source_locator": "p.792; Figure S2b cited",
+              "evidence": "100 to 200 nm",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf"
+            },
+            {
+              "scale": "nano",
+              "parameter": "interstructure_spacing",
+              "value": 100,
+              "unit": "nm",
+              "source_locator": "p.792",
+              "evidence": "approximately 100 nm",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "d",
+              "modality": "SEM",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+              "caption": "Etched inclined cones.",
+              "sample_match": "etch-time match; image before modification",
+              "license": null
+            },
+            {
+              "figure_label": "Figure 8",
+              "subpanel": "a,b",
+              "modality": "wetting plots",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+              "caption": "Contact and sliding angles.",
+              "sample_match": "explicit functionalized-sample match",
+              "license": null
+            }
+          ]
+        },
+        {
+          "sample_label": "Fluorosilane-modified featureless PET control",
+          "origin": "synthetic_control",
+          "substrate": "PET",
+          "structure_description": "Featureless polymer.",
+          "structure_tags": [
+            "planar_control"
+          ],
+          "chemistry_description": "Fluorosilane surface.",
+          "fluorinated": true,
+          "modifier": "fluorosilane",
+          "fabrication_description": "Surface-functionalized PET without cones.",
+          "source_locator": "p.794; Figure 8a",
+          "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 121,
+              "unit": "degree",
+              "qualifier": null,
+              "uncertainty": {
+                "value": 2,
+                "type": "reported_plus_minus_unspecified",
+                "unit": "degree"
+              },
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": null,
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "p.794; Figure 8a",
+              "evidence": "121 ± 2°",
+              "source_url": "https://www.che.nchu.edu.tw/uploads/file/thesis/20230504115530_acsanm9b02301.pdf",
+              "method": "KRÜSS G10; ten positions",
+              "source_type": "A",
+              "review_status": "needs_human_review"
+            }
+          ],
+          "structures": [],
+          "figures": []
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1021%2Facsanm.9b02301",
+      "metadata_verified": true,
+      "canonical_title": "Dragonfly-Wing-Inspired Inclined Irregular Conical Structures for Broadband Omnidirectional Antireflection Coatings"
+    }
+  ]
+}

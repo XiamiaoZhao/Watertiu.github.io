@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "extractor": "Codex, GPT-6 family",
+  "exact_model_snapshot": null,
+  "exact_model_snapshot_missing_reason": "The host did not expose an exact model snapshot identifier; none has been invented.",
+  "workflow": "Primary literature inspection, agent-assisted structured transcription, Crossref DOI verification, conservative normalization and independent logic review",
+  "external_llm_api_used": false,
+  "human_verified": false,
+  "rules": [
+    "Sample/formulation records do not assert independent physical specimen counts.",
+    "Repeated states remain separate measurements with original state labels.",
+    "Do not infer a Cassie state from a high contact angle.",
+    "Do not replace undefined optical measurement definitions or wavelengths with guesses.",
+    "Do not use search snippets as verified full-text experimental evidence.",
+    "Publisher-indexed abstract-only measurements remain explicitly restricted evidence.",
+    "Unrecognized fields and original evidence are retained in raw JSON and extra_json."
+  ],
+  "known_incomplete_capabilities": [
+    "No fully autonomous trustworthy sample-to-figure semantic matcher",
+    "No OCR pipeline for scanned literature",
+    "No complete extraction of every sample from all selected papers",
+    "No production-grade automatic SEM segmentation or universal graph digitizer",
+    "No human source sign-off or trained predictive model"
+  ]
+}

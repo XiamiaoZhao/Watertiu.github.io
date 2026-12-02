@@ -1,0 +1,3718 @@
+{
+  "scope": "Artificial transparent superhydrophobic coatings; primary studies only; pilot extraction; all numeric rows pending human review",
+  "retrieval_date": "2026-12-01",
+  "papers": [
+    {
+      "doi": "10.3390/polym16131876",
+      "title": "Transparent Superhydrophobic and Self-Cleaning Coating",
+      "authors": [
+        "Binbin Zhang",
+        "Xiaochen Xue",
+        "Lixia Zhao",
+        "Baorong Hou"
+      ],
+      "year": 2024,
+      "journal": "Polymers",
+      "url": "https://doi.org/10.3390/polym16131876",
+      "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "96.1% is coating/glass transmittance ratio, not absolute T. Absolute T values at 500 nm are retained separately. Impact-test droplet volume must not be assigned to static CA.",
+      "samples": [
+        {
+          "sample_label": "HF-SiO2@WPU",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Micron protrusions with nanoporous network",
+          "structure_tags": [
+            "hierarchical",
+            "nanoporous",
+            "silica_particles"
+          ],
+          "chemistry_description": "AEROSIL R972 hydrophobic fumed silica + WPU-2830",
+          "fluorinated": null,
+          "modifier": "Commercial hydrophobic R972; precise modifier not specified in paper",
+          "fabrication_description": "Mix 0.15 g R972 and 0.15 g WPU in ethanol; spray; cure 120 C for 1 h",
+          "source_locator": "Sections 2.1–2.3, 3.1–3.3",
+          "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 158.7,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1.5,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.2; Figure 6c",
+              "evidence": "WCA of 158.7 ± 1.5°",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": "OCA25; five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "HF-SiO2@WPU",
+              "condition": "as reported: HF-SiO2@WPU"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 6.2,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1.8,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding/roll-off angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.2; Figure 6e",
+              "evidence": "SA ... 6.2 ± 1.8°",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": "OCA25; five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "HF-SiO2@WPU",
+              "condition": "as reported: HF-SiO2@WPU"
+            },
+            {
+              "property": "transmittance",
+              "value": 83.4,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 500,
+              "band_nm": null,
+              "definition": "absolute transmittance of coated glass",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.3; Figure 8",
+              "evidence": "coating was 83.4% (wavelength: 500 nm)",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": "Hitachi U-3900H UV–Vis",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "HF-SiO2@WPU",
+              "condition": "as reported: HF-SiO2@WPU"
+            },
+            {
+              "property": "transmittance",
+              "value": 96.1,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 500,
+              "band_nm": null,
+              "definition": "relative transmittance; coated glass / bare glass × 100",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.3; Figure 8",
+              "evidence": "96.1% of that of the bare glass substrate",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "HF-SiO2@WPU",
+              "condition": "as reported: HF-SiO2@WPU"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro",
+              "parameter": "surface_areal_roughness_Sa",
+              "value": 1.36,
+              "unit": "um",
+              "source_locator": "Section 3.1; Figure 2e,f",
+              "evidence": "surface roughness average ... 1.36 μm",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "scale": "micro",
+              "parameter": "coating_thickness",
+              "value": 19.6,
+              "unit": "um",
+              "source_locator": "Section 3.1; Figure 3a",
+              "evidence": "average thickness ... 19.60 μm",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 16,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "R972, 16 nm",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "original_sample_label": "HF-SiO2@WPU"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "b–d",
+              "modality": "SEM",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "Coating surface at several magnifications",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "e,f",
+              "modality": "LSCM",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "Two and three dimensional coating topography",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "figure_label": "Figure 3",
+              "subpanel": "a",
+              "modality": "cross_section_SEM",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "Coating thickness",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": null,
+              "modality": "FTIR",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "WPU, HF-SiO2 and composite spectra",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "HF-SiO2@WPU"
+            },
+            {
+              "figure_label": "Figure 8",
+              "subpanel": null,
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "Bare and coated glass transmittance",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "HF-SiO2@WPU"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "bare glass control",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Smooth, flat untreated microscope slide",
+          "structure_tags": [
+            "smooth"
+          ],
+          "chemistry_description": "Uncoated glass",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Absolute-ethanol cleaning",
+          "source_locator": "Section 3.2; Figure 6a; Section 3.3",
+          "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 42.1,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 2.3,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.2; Figure 6a",
+              "evidence": "WCA of 42.1 ± 2.3°",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "bare glass control",
+              "condition": "as reported: bare glass control"
+            },
+            {
+              "property": "transmittance",
+              "value": 86.8,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 500,
+              "band_nm": null,
+              "definition": "absolute bare-glass transmittance",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.3; Figure 8",
+              "evidence": "bare glass substrate was 86.8%",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "bare glass control",
+              "condition": "as reported: bare glass control"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "a",
+              "modality": "SEM",
+              "source_url": "https://www.mdpi.com/2073-4360/16/13/1876",
+              "caption": "Bare glass surface",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "bare glass control"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.3390%2Fpolym16131876",
+      "metadata_verified": true,
+      "canonical_title": "Transparent Superhydrophobic and Self-Cleaning Coating"
+    },
+    {
+      "doi": "10.3390/coatings11030338",
+      "title": "Research on a Superhydrophobic Coating of Highly Transparent Wear-Resistant Inorganic/Organic Silicon Composite Resin",
+      "authors": [
+        "Yanze Liu"
+      ],
+      "year": 2021,
+      "journal": "Coatings",
+      "url": "https://doi.org/10.3390/coatings11030338",
+      "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Table 5 formulation series and Table 6 friction series are separate. Section 3.3 T=91–95% conflicts with Table 6 initial T=85%; both retained with distinct definitions. No interpolation from figures.",
+      "samples": [
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 0 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Resin without silica control",
+          "structure_tags": [
+            "resin_control"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 0 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 103,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "0 wt%: CA 103°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 0 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 0 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 74,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "0 wt%: roll angle 74°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 0 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 0 wt%"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "a",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 0 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 0 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 1.5 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "FAS-17 modified silica dispersed in silicone resin",
+          "structure_tags": [
+            "silica_particles",
+            "rough_composite"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 1.5 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 144,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.5 wt%: CA 144°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.5 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.5 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 20,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.5 wt%: roll angle 20°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.5 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.5 wt%"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 30,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "average particle size 30 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.5 wt%"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "b",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 1.5 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.5 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "FAS-17 modified silica dispersed in silicone resin",
+          "structure_tags": [
+            "silica_particles",
+            "rough_composite"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 1.7 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.7 wt%: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 9,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.7 wt%: roll angle 9°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            },
+            {
+              "property": "transmittance",
+              "value": [
+                91,
+                95
+              ],
+              "unit": "%",
+              "qualifier": "range",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": [
+                400,
+                800
+              ],
+              "definition": "reported spectral transmittance range of coated glass; baseline unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.3; Figure 6b",
+              "evidence": "about 91%–95%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 30,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "average particle size 30 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            },
+            {
+              "scale": "micro",
+              "parameter": "coating_thickness",
+              "value": 15,
+              "unit": "um",
+              "source_locator": "Section 2.2.3",
+              "evidence": "coating thickness ... 15 μm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "c",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 1.7 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            },
+            {
+              "figure_label": "Figure 6",
+              "subpanel": "b",
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Coated slide transmission spectrum",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.7 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 1.9 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "FAS-17 modified silica dispersed in silicone resin",
+          "structure_tags": [
+            "silica_particles",
+            "rough_composite"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 1.9 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 150.5,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.9 wt%: CA 150.5°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.9 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.9 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 5,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "1.9 wt%: roll angle 5°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.9 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 1.9 wt%"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 30,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "average particle size 30 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.9 wt%"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "d",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 1.9 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 1.9 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 2.1 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "FAS-17 modified silica dispersed in silicone resin",
+          "structure_tags": [
+            "silica_particles",
+            "rough_composite"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 2.1 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "2.1 wt%: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.1 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 2.1 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 4,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "2.1 wt%: roll angle 4°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.1 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 2.1 wt%"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 30,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "average particle size 30 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.1 wt%"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "e",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 2.1 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.1 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SJ-32F:9825=9:1; modified silica 2.3 wt%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "FAS-17 modified silica dispersed in silicone resin",
+          "structure_tags": [
+            "silica_particles",
+            "rough_composite"
+          ],
+          "chemistry_description": "Inorganic SJ-32F + organic 9825 silicone resins",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Spray on glass; room-temperature curing 6 h",
+          "source_locator": "Table 5, column 2.3 wt%; Section 2.2",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 150,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "2.3 wt%: CA 150°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": "Five surface positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.3 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 2.3 wt%"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 2.5,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water rolling angle (paper labels SA)",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 5",
+              "evidence": "2.3 wt%: roll angle 2.5°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.3 wt%",
+              "condition": "as reported: SJ-32F:9825=9:1; modified silica 2.3 wt%"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nominal_feed_particle_diameter",
+              "value": 30,
+              "unit": "nm",
+              "source_locator": "Section 2.1",
+              "evidence": "average particle size 30 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.3 wt%"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "f",
+              "modality": "contact_angle_image",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "caption": "Wetting at 2.3 wt% silica",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SJ-32F:9825=9:1; modified silica 2.3 wt%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "1.7 wt% silica durability test series specimen",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": null,
+          "structure_tags": [
+            "abrasion_series"
+          ],
+          "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+          "source_locator": "Section 2.2.5; Table 6",
+          "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "0 cycles: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 0 cycles",
+              "condition": "1.7 wt% silica; friction 0 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 85,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "0 cycles: T 85%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 0 cycles",
+              "condition": "1.7 wt% silica; friction 0 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "20 cycles: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 20 cycles",
+              "condition": "1.7 wt% silica; friction 20 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 85,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "20 cycles: T 85%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 20 cycles",
+              "condition": "1.7 wt% silica; friction 20 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 150,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "40 cycles: CA 150°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 40 cycles",
+              "condition": "1.7 wt% silica; friction 40 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 84,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "40 cycles: T 84%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 40 cycles",
+              "condition": "1.7 wt% silica; friction 40 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "60 cycles: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 60 cycles",
+              "condition": "1.7 wt% silica; friction 60 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 83,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "60 cycles: T 83%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 60 cycles",
+              "condition": "1.7 wt% silica; friction 60 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "80 cycles: CA 151°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 80 cycles",
+              "condition": "1.7 wt% silica; friction 80 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 82,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "80 cycles: T 82%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 80 cycles",
+              "condition": "1.7 wt% silica; friction 80 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 149,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Table 6",
+              "evidence": "100 cycles: CA 149°",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 100 cycles",
+              "condition": "1.7 wt% silica; friction 100 cycles"
+            },
+            {
+              "property": "transmittance",
+              "value": 82,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "friction-series reported transmittance; wavelength and averaging unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Table 6",
+              "evidence": "100 cycles: T 82%",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "1.7 wt% silica; friction 100 cycles",
+              "condition": "1.7 wt% silica; friction 100 cycles"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null,
+          "source_sample_records": [
+            {
+              "sample_label": "1.7 wt% silica; friction 0 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "1.7 wt% silica; friction 20 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "1.7 wt% silica; friction 40 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "1.7 wt% silica; friction 60 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "1.7 wt% silica; friction 80 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "1.7 wt% silica; friction 100 cycles",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "SJ-32F:9825 9:1 with FAS-17 silica",
+              "fluorinated": true,
+              "modifier": "FAS-17",
+              "fabrication_description": "800-mesh sandpaper, 20 g load, 100 mm travel per cycle",
+              "source_locator": "Section 2.2.5; Table 6",
+              "source_url": "https://www.mdpi.com/2079-6412/11/3/338",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            }
+          ],
+          "notes": "Friction conditions are measurement states of one reported material series. This series remains separate from the standard 1.7 wt% formulation record because Table 6 initial transmittance is 85%, unlike the 91–95% spectral range in Section 3.3. Physical specimen count is unresolved."
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.3390%2Fcoatings11030338",
+      "metadata_verified": true,
+      "canonical_title": "Research on a Superhydrophobic Coating of Highly Transparent Wear-Resistant Inorganic/Organic Silicon Composite Resin"
+    },
+    {
+      "doi": "10.3390/coatings15101160",
+      "title": "Synergistic ATO/SiO2 Composite Coatings for Transparent Superhydrophobic and Thermal-Insulating Performance",
+      "authors": [
+        "Guodong Qin",
+        "Lei Li",
+        "Qier An"
+      ],
+      "year": 2025,
+      "journal": "Coatings",
+      "url": "https://doi.org/10.3390/coatings15101160",
+      "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Sample x-y denotes SiO2 and ATO mass in g. Droplet volume not found in characterization section; left null.",
+      "samples": [
+        {
+          "sample_label": "SHTTI-0.6-0",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Particle agglomerates and microcavities in epoxy matrix",
+          "structure_tags": [
+            "particle_composite",
+            "microcavities"
+          ],
+          "chemistry_description": "SiO2/ATO/E51 epoxy; PFDTES on silica and KH560 on ATO",
+          "fluorinated": true,
+          "modifier": "PFDTES; KH560 where ATO is present",
+          "fabrication_description": "Spray coating; cure 80 C for 2 h",
+          "source_locator": "Section 2.2; Section 3.1, Figure 3a,b",
+          "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 151.6,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.1; Figure 3a,b",
+              "evidence": "SHTTI-0.6-0: WCA 151.6°",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "method": "OCA25, five points averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SHTTI-0.6-0",
+              "condition": "as reported: SHTTI-0.6-0"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SHTTI-0-0.8",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Particle agglomerates and microcavities in epoxy matrix",
+          "structure_tags": [
+            "particle_composite",
+            "microcavities"
+          ],
+          "chemistry_description": "SiO2/ATO/E51 epoxy; PFDTES on silica and KH560 on ATO",
+          "fluorinated": false,
+          "modifier": "KH560",
+          "fabrication_description": "Spray coating; cure 80 C for 2 h",
+          "source_locator": "Section 2.2; Section 3.1, Figure 3a,b",
+          "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 72.8,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.1; Figure 3a,b",
+              "evidence": "SHTTI-0-0.8: WCA 72.8°",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "method": "OCA25, five points averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SHTTI-0-0.8",
+              "condition": "as reported: SHTTI-0-0.8"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "SHTTI-0.6-0.8",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Particle agglomerates and microcavities in epoxy matrix",
+          "structure_tags": [
+            "particle_composite",
+            "microcavities"
+          ],
+          "chemistry_description": "SiO2/ATO/E51 epoxy; PFDTES on silica and KH560 on ATO",
+          "fluorinated": true,
+          "modifier": "PFDTES; KH560 where ATO is present",
+          "fabrication_description": "Spray coating; cure 80 C for 2 h",
+          "source_locator": "Section 2.2; Section 3.1, Figure 3a,b",
+          "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 162.4,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.1; Figure 3a,b",
+              "evidence": "SHTTI-0.6-0.8: WCA 162.4°",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "method": "OCA25, five points averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SHTTI-0.6-0.8",
+              "condition": "as reported: SHTTI-0.6-0.8"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 3,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding/roll-off angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract; Figure 3b",
+              "evidence": "sliding angle (SA) of 3°",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SHTTI-0.6-0.8",
+              "condition": "as reported: SHTTI-0.6-0.8"
+            },
+            {
+              "property": "transmittance",
+              "value": 72,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 520,
+              "band_nm": null,
+              "definition": "absolute coated-glass transmittance",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract; Section 3.2, Figure 4d",
+              "evidence": "72% at 520 nm",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "SHTTI-0.6-0.8",
+              "condition": "as reported: SHTTI-0.6-0.8"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "a–c",
+              "modality": "SEM",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "caption": "Optimized coating at three magnifications",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SHTTI-0.6-0.8"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "j",
+              "modality": "FTIR",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "caption": "Feed powders and composite coating",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SHTTI-0.6-0.8"
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "d",
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.mdpi.com/2079-6412/15/10/1160",
+              "caption": "Bare and coated glass transmittance",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "SHTTI-0.6-0.8"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.3390%2Fcoatings15101160",
+      "metadata_verified": true,
+      "canonical_title": "Synergistic ATO/SiO2 Composite Coatings for Transparent Superhydrophobic and Thermal-Insulating Performance"
+    },
+    {
+      "doi": "10.3390/app13031707",
+      "title": "Simple, Scalable Route to Produce Transparent Superhydrophobic/Hydrophilic Film Surfaces",
+      "authors": [
+        "Shroq AlZadjali",
+        "Zineb Matouk",
+        "Abdulla AlShehhi",
+        "Nitul Rajput",
+        "Meriam Mohammedture",
+        "Monserrat Guttierrez"
+      ],
+      "year": 2023,
+      "journal": "Applied Sciences",
+      "url": "https://doi.org/10.3390/app13031707",
+      "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Abstract 99% at 600 nm is not linked unambiguously to a formulation; not assigned to a sample. Section 3.4 gives measured endpoint controls. 70% is selected as tradeoff but its exact values require figure digitization.",
+      "samples": [
+        {
+          "sample_label": "f-SiO2 content 0%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "TEOS sol-gel control",
+          "structure_tags": [
+            "sol_gel_control"
+          ],
+          "chemistry_description": "TEOS sol-gel / commercial AEROSIL RX300 functionalized silica",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "Ultrasonic spray deposition on glass",
+          "source_locator": "Section 3.4; Figure 6",
+          "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 30,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 15,
+              "source_locator": "Section 3.4; Figure 6",
+              "evidence": "0% f-SiO2: WCA 30°",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "method": "Ramé-hart 590; three positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "f-SiO2 content 0%",
+              "condition": "as reported: f-SiO2 content 0%"
+            },
+            {
+              "property": "transmittance",
+              "value": 80.4,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "reported average spectral transmittance; averaging interval not explicit",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.4; Figure 6",
+              "evidence": "0% f-SiO2: average T 80.4%",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "method": "Perkin Elmer Lambda1050; measured window 350–800 nm",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "f-SiO2 content 0%",
+              "condition": "as reported: f-SiO2 content 0%"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 6",
+              "subpanel": null,
+              "modality": "wetting_and_transmittance",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "caption": "Content-dependent transmittance and WCA images",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "f-SiO2 content 0%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "f-SiO2 content 100%",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Functionalized silica particle coating",
+          "structure_tags": [
+            "silica_particles"
+          ],
+          "chemistry_description": "TEOS sol-gel / commercial AEROSIL RX300 functionalized silica",
+          "fluorinated": null,
+          "modifier": "Commercial RX300 functionalization",
+          "fabrication_description": "Ultrasonic spray deposition on glass",
+          "source_locator": "Section 3.4; Figure 6",
+          "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 158,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 15,
+              "source_locator": "Section 3.4; Figure 6",
+              "evidence": "100% f-SiO2: WCA 158°",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "method": "Ramé-hart 590; three positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "f-SiO2 content 100%",
+              "condition": "as reported: f-SiO2 content 100%"
+            },
+            {
+              "property": "transmittance",
+              "value": 50,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "reported average spectral transmittance; averaging interval not explicit",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Section 3.4; Figure 6",
+              "evidence": "100% f-SiO2: average T 50%",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "method": "Perkin Elmer Lambda1050; measured window 350–800 nm",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "f-SiO2 content 100%",
+              "condition": "as reported: f-SiO2 content 100%"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 6",
+              "subpanel": null,
+              "modality": "wetting_and_transmittance",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "caption": "Content-dependent transmittance and WCA images",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "f-SiO2 content 100%"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "70% functionalized silica formulation (selected tradeoff)",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Silica particle / sol-gel composite",
+          "structure_tags": [
+            "silica_particles",
+            "porous"
+          ],
+          "chemistry_description": "RX300 f-SiO2 and TEOS sol-gel",
+          "fluorinated": null,
+          "modifier": null,
+          "fabrication_description": "70 mL nanoparticle/EtOH suspension + 30 mL sol-gel; ultrasonic spray",
+          "source_locator": "Sections 2.2 and 3.4",
+          "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+          "measurements": [],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "TEM_feed_particle_diameter",
+              "value": [
+                10,
+                25
+              ],
+              "unit": "nm",
+              "source_locator": "Section 3.1; Figure 2a,b",
+              "evidence": "silica ... size range of 10–25 nm",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "original_sample_label": "70% functionalized silica formulation (selected tradeoff)"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "a,b",
+              "modality": "TEM",
+              "source_url": "https://www.mdpi.com/2076-3417/13/3/1707",
+              "caption": "Silica raw material images; feed, not coating",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "70% functionalized silica formulation (selected tradeoff)"
+            }
+          ],
+          "notes": "No sample-specific exact CA/T extracted; no abstract number inherited.",
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.3390%2Fapp13031707",
+      "metadata_verified": true,
+      "canonical_title": "Simple, Scalable Route to Produce Transparent Superhydrophobic/Hydrophilic Film Surfaces"
+    },
+    {
+      "doi": "10.1038/s41598-017-15287-8",
+      "title": "Transparent, abrasion-insensitive superhydrophobic coatings for real-world applications",
+      "authors": [
+        "Dorothea Helmer",
+        "Nico Keller",
+        "Frederik Kotz",
+        "Friederike Stolz",
+        "Christian Greiner",
+        "Tobias M. Nargang",
+        "Kai Sachsenheimer",
+        "Bastian E. Rapp"
+      ],
+      "year": 2017,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-017-15287-8",
+      "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Optical T is measured against supporting glass, so coating-only ratio. Optical-state controls at 400 nm are not merged with CA measured over a separate set. SI linked but not retrieved.",
+      "samples": [
+        {
+          "sample_label": "Fluoropor; rough lid removed; general characterization",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Bulk nano/micro porous fluoropolymer foam",
+          "structure_tags": [
+            "bulk_porosity",
+            "polymer_foam"
+          ],
+          "chemistry_description": "Fluorolink MD700 fluoropolymer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "UV radical polymerization with cyclohexanol/perfluorooctanol porogens; remove smooth lid",
+          "source_locator": "Results; Figure 2d; Methods",
+          "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 163.7,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 6.8,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Results; Figure 2d",
+              "evidence": "average ... 163.7 ± 6.8°",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": "Mean across 1–15 uL drop-volume series; do not assign one volume",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor; rough lid removed; general characterization",
+              "condition": "as reported: Fluoropor; rough lid removed; general characterization"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 6.6,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1.7,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water roll-off angle",
+              "liquid": "water",
+              "droplet_volume_ul": 10,
+              "source_locator": "Results; Methods, Contact angle measurement",
+              "evidence": "roll-off-angle of 6.6 ± 1.7°",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor; rough lid removed; general characterization",
+              "condition": "as reported: Fluoropor; rough lid removed; general characterization"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 1",
+              "subpanel": "a",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "caption": "Surface and bulk foam microstructure",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "Fluoropor; rough lid removed; general characterization"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "Fluoropor 100 um; non-foamed",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "non-foamed",
+          "structure_tags": [
+            "optical_state_control"
+          ],
+          "chemistry_description": "Fluorolink MD700 fluoropolymer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "UV polymerization; state-dependent foam and lid conditions",
+          "source_locator": "Results; supplementary Figure S3 referenced in main text",
+          "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 99,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 400,
+              "band_nm": null,
+              "definition": "coating-only optical transmission, normalized against supporting glass",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Results; paragraph beginning 'At 400 nm'",
+              "evidence": "100 μm films; non-foamed: 99%",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor 100 um; non-foamed",
+              "condition": "as reported: Fluoropor 100 um; non-foamed"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro",
+              "parameter": "coating_thickness",
+              "value": 100,
+              "unit": "um",
+              "source_locator": "Results; S3 discussion",
+              "evidence": "100 μm films",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "original_sample_label": "Fluoropor 100 um; non-foamed"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "Fluoropor 100 um; foamed smooth lid intact",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "foamed smooth lid intact",
+          "structure_tags": [
+            "optical_state_control"
+          ],
+          "chemistry_description": "Fluorolink MD700 fluoropolymer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "UV polymerization; state-dependent foam and lid conditions",
+          "source_locator": "Results; supplementary Figure S3 referenced in main text",
+          "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 86,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 400,
+              "band_nm": null,
+              "definition": "coating-only optical transmission, normalized against supporting glass",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Results; paragraph beginning 'At 400 nm'",
+              "evidence": "100 μm films; foamed smooth lid intact: 86%",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor 100 um; foamed smooth lid intact",
+              "condition": "as reported: Fluoropor 100 um; foamed smooth lid intact"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro",
+              "parameter": "coating_thickness",
+              "value": 100,
+              "unit": "um",
+              "source_locator": "Results; S3 discussion",
+              "evidence": "100 μm films",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "original_sample_label": "Fluoropor 100 um; foamed smooth lid intact"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "Fluoropor 100 um; foamed rough lid removed",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "foamed rough lid removed",
+          "structure_tags": [
+            "optical_state_control"
+          ],
+          "chemistry_description": "Fluorolink MD700 fluoropolymer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "UV polymerization; state-dependent foam and lid conditions",
+          "source_locator": "Results; supplementary Figure S3 referenced in main text",
+          "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 66,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 400,
+              "band_nm": null,
+              "definition": "coating-only optical transmission, normalized against supporting glass",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Results; paragraph beginning 'At 400 nm'",
+              "evidence": "100 μm films; foamed rough lid removed: 66%",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor 100 um; foamed rough lid removed",
+              "condition": "as reported: Fluoropor 100 um; foamed rough lid removed"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro",
+              "parameter": "coating_thickness",
+              "value": 100,
+              "unit": "um",
+              "source_locator": "Results; S3 discussion",
+              "evidence": "100 μm films",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "original_sample_label": "Fluoropor 100 um; foamed rough lid removed"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "Fluoropor abrasion durability test series",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": null,
+          "structure_tags": [
+            "abrasion_series",
+            "bulk_porosity"
+          ],
+          "chemistry_description": "Fluoropor",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "Approximately 80 um initial coating; sandpaper then microfiber polishing",
+          "source_locator": "Results; Figure 3c",
+          "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 165,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 2,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results; Figure 3c",
+              "evidence": "before abrasion: 165 ± 2°",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor abrasion series; before abrasion",
+              "condition": "Fluoropor abrasion series; before abrasion"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 161,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 4,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results; Figure 3c",
+              "evidence": "after removal of 20 um: 161 ± 4°",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor abrasion series; after removal of 20 um",
+              "condition": "Fluoropor abrasion series; after removal of 20 um"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 161,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 2,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results; Figure 3c",
+              "evidence": "after abrasion and microfiber polishing: 161 ± 2°",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "Fluoropor abrasion series; after abrasion and microfiber polishing",
+              "condition": "Fluoropor abrasion series; after abrasion and microfiber polishing"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null,
+          "source_sample_records": [
+            {
+              "sample_label": "Fluoropor abrasion series; before abrasion",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series",
+                "bulk_porosity"
+              ],
+              "chemistry_description": "Fluoropor",
+              "fluorinated": true,
+              "modifier": null,
+              "fabrication_description": "Approximately 80 um initial coating; sandpaper then microfiber polishing",
+              "source_locator": "Results; Figure 3c",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "Fluoropor abrasion series; after removal of 20 um",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series",
+                "bulk_porosity"
+              ],
+              "chemistry_description": "Fluoropor",
+              "fluorinated": true,
+              "modifier": null,
+              "fabrication_description": "Approximately 80 um initial coating; sandpaper then microfiber polishing",
+              "source_locator": "Results; Figure 3c",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "Fluoropor abrasion series; after abrasion and microfiber polishing",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "abrasion_series",
+                "bulk_porosity"
+              ],
+              "chemistry_description": "Fluoropor",
+              "fluorinated": true,
+              "modifier": null,
+              "fabrication_description": "Approximately 80 um initial coating; sandpaper then microfiber polishing",
+              "source_locator": "Results; Figure 3c",
+              "source_url": "https://www.nature.com/articles/s41598-017-15287-8",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            }
+          ],
+          "notes": "Before abrasion, after 20 um removal, and after polishing are measurement states of one reported material series; no independent physical-specimen count is claimed."
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41598-017-15287-8",
+      "metadata_verified": true,
+      "canonical_title": "Transparent, abrasion-insensitive superhydrophobic coatings for real-world applications"
+    },
+    {
+      "doi": "10.1038/s41598-018-37016-5",
+      "title": "Facile fabrication and mechanistic understanding of a transparent reversible superhydrophobic – superhydrophilic surface",
+      "authors": [
+        "B. Majhy",
+        "R. Iqbal",
+        "A. K. Sen"
+      ],
+      "year": 2018,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-018-37016-5",
+      "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "HTML has apparent typographical errors (1.61° instead of 161°; 450° drawing test; transmission wavelength units cm−1). Only unambiguous values retained; optical curve requires original figure verification.",
+      "samples": [
+        {
+          "sample_label": "TSHB; PDMS soot-template surface",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Micro/nanogrooves in PDMS after soot removal",
+          "structure_tags": [
+            "micro_nano_grooves",
+            "soot_template"
+          ],
+          "chemistry_description": "PDMS; n-hexane dilution; candle-soot template",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Candle-soot partially cured PDMS, remove soot using water jet",
+          "source_locator": "Abstract; Results, TSHB; Figure 2",
+          "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 161,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Abstract; Figure 2a",
+              "evidence": "WCA = 161° ± 1°",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "TSHB; PDMS soot-template surface",
+              "condition": "TSHB; PDMS soot-template surface; physical specimen identity across treatments is unconfirmed"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 160,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results; Figure 3",
+              "evidence": "after water jet: 160 ± 1°",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "TSHB; after water jet",
+              "condition": "TSHB; after water jet; physical specimen identity across treatments is unconfirmed"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 130,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Results; Figure 3",
+              "evidence": "after ultrasonication 2 min: 130 ± 1°",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "TSHB; after ultrasonication 2 min",
+              "condition": "TSHB; after ultrasonication 2 min; physical specimen identity across treatments is unconfirmed"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "average_roughness_Ra",
+              "value": 70,
+              "unit": "nm",
+              "source_locator": "Results; Figure 4",
+              "evidence": "Ra = 70 nm",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "original_sample_label": "TSHB; PDMS soot-template surface"
+            },
+            {
+              "scale": "nano",
+              "parameter": "root_mean_square_roughness_Rq",
+              "value": 110,
+              "unit": "nm",
+              "source_locator": "Results; Figure 4",
+              "evidence": "Rq = 110 nm",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "original_sample_label": "TSHB; PDMS soot-template surface"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "c",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "caption": "TSHB surface grooves",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "TSHB; PDMS soot-template surface"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "d",
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "caption": "TSHB and planar PDMS optical spectra; units require check",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "TSHB; PDMS soot-template surface"
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": null,
+              "modality": "FTIR_and_topography",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "caption": "TSHB and TSHL chemistry/topography",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "TSHB; PDMS soot-template surface"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null,
+          "source_sample_records": [
+            {
+              "sample_label": "TSHB; PDMS soot-template surface",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": "Micro/nanogrooves in PDMS after soot removal",
+              "structure_tags": [
+                "micro_nano_grooves",
+                "soot_template"
+              ],
+              "chemistry_description": "PDMS; n-hexane dilution; candle-soot template",
+              "fluorinated": false,
+              "modifier": null,
+              "fabrication_description": "Candle-soot partially cured PDMS, remove soot using water jet",
+              "source_locator": "Abstract; Results, TSHB; Figure 2",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "TSHB; after water jet",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "durability_series"
+              ],
+              "chemistry_description": "Rough PDMS",
+              "fluorinated": false,
+              "modifier": null,
+              "fabrication_description": "after water jet",
+              "source_locator": "Results, Mechanical and chemical stability; Figure 3",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "TSHB; after ultrasonication 2 min",
+              "origin": "artificial",
+              "substrate": "glass",
+              "structure_description": null,
+              "structure_tags": [
+                "durability_series"
+              ],
+              "chemistry_description": "Rough PDMS",
+              "fluorinated": false,
+              "modifier": null,
+              "fabrication_description": "after ultrasonication 2 min",
+              "source_locator": "Results, Mechanical and chemical stability; Figure 3",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            }
+          ],
+          "notes": "Water-jet and ultrasonication results are grouped by reported TSHB material. The source does not establish that these conditions used the same physical specimen; no such claim is made."
+        },
+        {
+          "sample_label": "TSHL; oxygen-plasma treated TSHB",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Plasma-treated rough PDMS",
+          "structure_tags": [
+            "plasma_treated",
+            "micro_nano_grooves"
+          ],
+          "chemistry_description": "Hydroxylated PDMS surface",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Oxygen plasma exposure of TSHB",
+          "source_locator": "Abstract; Results, TSHL",
+          "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 1,
+              "unit": "deg",
+              "qualifier": "<",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 5,
+              "source_locator": "Abstract",
+              "evidence": "WCA < 1°",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "TSHL; oxygen-plasma treated TSHB",
+              "condition": "as reported: TSHL; oxygen-plasma treated TSHB"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "average_roughness_Ra",
+              "value": 60,
+              "unit": "nm",
+              "source_locator": "Results; Figure 4",
+              "evidence": "Ra = 60 nm",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "original_sample_label": "TSHL; oxygen-plasma treated TSHB"
+            },
+            {
+              "scale": "nano",
+              "parameter": "root_mean_square_roughness_Rq",
+              "value": 90,
+              "unit": "nm",
+              "source_locator": "Results; Figure 4",
+              "evidence": "Rq = 90 nm",
+              "source_url": "https://www.nature.com/articles/s41598-018-37016-5",
+              "original_sample_label": "TSHL; oxygen-plasma treated TSHB"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41598-018-37016-5",
+      "metadata_verified": true,
+      "canonical_title": "Facile fabrication and mechanistic understanding of a transparent reversible superhydrophobic – superhydrophilic surface"
+    },
+    {
+      "doi": "10.1038/s41598-022-06220-9",
+      "title": "Efficient oil–water separation coating with robust superhydrophobicity and high transparency",
+      "authors": [
+        "Baiyi Chen",
+        "Rongrong Zhang",
+        "Hexuan Fu",
+        "Jiadai Xu",
+        "Yuan Jing",
+        "Guohe Xu",
+        "Bin Wang",
+        "Xu Hou"
+      ],
+      "year": 2022,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-022-06220-9",
+      "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Visible transmission is described qualitatively as nearly matching quartz; no precise T extracted. Quartz and mesh must remain distinct substrates.",
+      "samples": [
+        {
+          "sample_label": "bare quartz",
+          "origin": "artificial",
+          "substrate": "quartz wafer",
+          "structure_description": "bare quartz",
+          "structure_tags": [
+            "smooth"
+          ],
+          "chemistry_description": "Uncoated quartz",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Soot deposition; SiCl4 CVD; calcine 600 C/30 min; final fluoro-CVD as applicable",
+          "source_locator": "Results, Surface modification and characterization; Figure 2a–d",
+          "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 58.4,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results; Figure 2a–d",
+              "evidence": "bare quartz: CA 58.4°",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "method": "OCA100; multiple surface areas",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "bare quartz",
+              "condition": "as reported: bare quartz"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "candle soot on quartz",
+          "origin": "artificial",
+          "substrate": "quartz wafer",
+          "structure_description": "candle soot on quartz",
+          "structure_tags": [
+            "soot_template",
+            "porous_shell"
+          ],
+          "chemistry_description": "Carbon soot",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Soot deposition; SiCl4 CVD; calcine 600 C/30 min; final fluoro-CVD as applicable",
+          "source_locator": "Results, Surface modification and characterization; Figure 2a–d",
+          "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 154.4,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results; Figure 2a–d",
+              "evidence": "candle soot on quartz: CA 154.4°",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "method": "OCA100; multiple surface areas",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "candle soot on quartz",
+              "condition": "as reported: candle soot on quartz"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "silica shell before fluorosilane",
+          "origin": "artificial",
+          "substrate": "quartz wafer",
+          "structure_description": "silica shell before fluorosilane",
+          "structure_tags": [
+            "soot_template",
+            "porous_shell"
+          ],
+          "chemistry_description": "SiCl4-derived porous silica shell",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Soot deposition; SiCl4 CVD; calcine 600 C/30 min; final fluoro-CVD as applicable",
+          "source_locator": "Results, Surface modification and characterization; Figure 2a–d",
+          "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 0,
+              "unit": "deg",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results; Figure 2a–d",
+              "evidence": "silica shell before fluorosilane: CA about 0°",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "method": "OCA100; multiple surface areas",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "silica shell before fluorosilane",
+              "condition": "as reported: silica shell before fluorosilane"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "final fluorosilane silica shell",
+          "origin": "artificial",
+          "substrate": "quartz wafer",
+          "structure_description": "final fluorosilane silica shell",
+          "structure_tags": [
+            "soot_template",
+            "porous_shell"
+          ],
+          "chemistry_description": "Hollow silica shell with perfluorooctyl trichlorosilane",
+          "fluorinated": true,
+          "modifier": "Trichloro(1H,1H,2H,2H-perfluorooctyl)silane",
+          "fabrication_description": "Soot deposition; SiCl4 CVD; calcine 600 C/30 min; final fluoro-CVD as applicable",
+          "source_locator": "Results, Surface modification and characterization; Figure 2a–d",
+          "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 153,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results; Figure 2a–d",
+              "evidence": "final fluorosilane silica shell: CA 153°",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "method": "OCA100; multiple surface areas",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "final fluorosilane silica shell",
+              "condition": "as reported: final fluorosilane silica shell"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "d",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "caption": "Hollow silica shell on quartz",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "final fluorosilane silica shell"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "e",
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "caption": "Bare and coated quartz transmission, plus thermal data",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "final fluorosilane silica shell"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "f",
+              "modality": "FTIR",
+              "source_url": "https://www.nature.com/articles/s41598-022-06220-9",
+              "caption": "Bare and modified shell spectra",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "final fluorosilane silica shell"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41598-022-06220-9",
+      "metadata_verified": true,
+      "canonical_title": "Efficient oil–water separation coating with robust superhydrophobicity and high transparency"
+    },
+    {
+      "doi": "10.1038/srep19178",
+      "title": "Transparent superwetting nanofilms with enhanced durability at model physiological condition",
+      "authors": [
+        "Sunghee Hwangbo",
+        "Jiwoong Heo",
+        "Xiangde Lin",
+        "Moonhyun Choi",
+        "Jinkee Hong"
+      ],
+      "year": 2016,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/srep19178",
+      "source_url": "https://www.nature.com/articles/srep19178",
+      "fulltext_status": "full_text_read",
+      "si_status": "not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "CAH is not a sliding angle and is not entered as SA. Exact CA for 20-bilayer optical sample not inherited from 5 or 40 bilayers. Text has contradictory thickness labels and CAH inequality typo; retained values need human review.",
+      "samples": [
+        {
+          "sample_label": "BF 5 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Organosilicate layer-by-layer nanofilm",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "Unannealed BPEI/F-SiSQ multilayer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "BPEI/F-SiSQ LbL; annealing and FDTS treatment depend on sample label",
+          "source_locator": "Results, Wetting properties; Figure 5a–c",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 3.1,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results, Wetting properties; Figure 5a–c",
+              "evidence": "BF 5 bilayers: SCA 3.1°",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": "Five replicates; IMAGE J LB-ADSA",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BF 5 bilayers",
+              "condition": "as reported: BF 5 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "BFA 5 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Organosilicate layer-by-layer nanofilm",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "Annealed BPEI/F-SiSQ multilayer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "BPEI/F-SiSQ LbL; annealing and FDTS treatment depend on sample label",
+          "source_locator": "Results, Wetting properties; Figure 5a–c",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 127,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results, Wetting properties; Figure 5a–c",
+              "evidence": "BFA 5 bilayers: SCA 127°",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": "Five replicates; IMAGE J LB-ADSA",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BFA 5 bilayers",
+              "condition": "as reported: BFA 5 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "BFA 40 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Organosilicate layer-by-layer nanofilm",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "Annealed BPEI/F-SiSQ multilayer",
+          "fluorinated": true,
+          "modifier": null,
+          "fabrication_description": "BPEI/F-SiSQ LbL; annealing and FDTS treatment depend on sample label",
+          "source_locator": "Results, Wetting properties; Figure 5a–c",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 134,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results, Wetting properties; Figure 5a–c",
+              "evidence": "BFA 40 bilayers: SCA 134°",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": "Five replicates; IMAGE J LB-ADSA",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BFA 40 bilayers",
+              "condition": "as reported: BFA 40 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "BFFA 5 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Organosilicate layer-by-layer nanofilm",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "FDTS coated and annealed BPEI/F-SiSQ multilayer",
+          "fluorinated": true,
+          "modifier": "FDTS",
+          "fabrication_description": "BPEI/F-SiSQ LbL; annealing and FDTS treatment depend on sample label",
+          "source_locator": "Results, Wetting properties; Figure 5a–c",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 162,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results, Wetting properties; Figure 5a–c",
+              "evidence": "BFFA 5 bilayers: SCA 162°",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": "Five replicates; IMAGE J LB-ADSA",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BFFA 5 bilayers",
+              "condition": "as reported: BFFA 5 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "BFFA 40 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Organosilicate layer-by-layer nanofilm",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "FDTS coated and annealed BPEI/F-SiSQ multilayer",
+          "fluorinated": true,
+          "modifier": "FDTS",
+          "fabrication_description": "BPEI/F-SiSQ LbL; annealing and FDTS treatment depend on sample label",
+          "source_locator": "Results, Wetting properties; Figure 5a–c",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 171,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 4,
+              "source_locator": "Results, Wetting properties; Figure 5a–c",
+              "evidence": "BFFA 40 bilayers: SCA 171°",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": "Five replicates; IMAGE J LB-ADSA",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BFFA 40 bilayers",
+              "condition": "as reported: BFFA 40 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "BFFA 20 bilayers",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": "Annealed and FDTS-coated organosilicate multilayer",
+          "structure_tags": [
+            "layer_by_layer",
+            "nanoscale_roughness"
+          ],
+          "chemistry_description": "BPEI/F-SiSQ; FDTS top treatment",
+          "fluorinated": true,
+          "modifier": "FDTS",
+          "fabrication_description": "20 LbL bilayers followed by FDTS coating and annealing",
+          "source_locator": "Results, Transmittance; Figure 5d; supplementary Figure S5",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 99.99,
+              "unit": "%",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": 550,
+              "band_nm": null,
+              "definition": "absolute transmittance of coated quartz; UV–vis",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Results, Transmittance",
+              "evidence": "approximately 99.99% at 550 nm",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "BFFA 20 bilayers",
+              "condition": "as reported: BFFA 20 bilayers"
+            }
+          ],
+          "structures": [],
+          "figures": [
+            {
+              "figure_label": "Figure 5",
+              "subpanel": "d",
+              "modality": "photograph",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "caption": "Transparent BFFA 20-bilayer quartz sample",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "BFFA 20 bilayers"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "untreated quartz optical control",
+          "origin": "artificial",
+          "substrate": "quartz glass",
+          "structure_description": null,
+          "structure_tags": [
+            "uncoated_control"
+          ],
+          "chemistry_description": "Quartz glass",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Untreated quartz",
+          "source_locator": "Results, Transmittance",
+          "source_url": "https://www.nature.com/articles/srep19178",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 96.62,
+              "unit": "%",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": 550,
+              "band_nm": null,
+              "definition": "absolute bare quartz transmittance",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Results, Transmittance",
+              "evidence": "untreated quartz ... approximately 96.62%",
+              "source_url": "https://www.nature.com/articles/srep19178",
+              "method": null,
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "untreated quartz optical control",
+              "condition": "as reported: untreated quartz optical control"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1038%2Fsrep19178",
+      "metadata_verified": true,
+      "canonical_title": "Transparent superwetting nanofilms with enhanced durability at model physiological condition"
+    },
+    {
+      "doi": "10.1016/j.matlet.2018.09.043",
+      "title": "A facile approach to develop modified nano-silica embedded polystyrene based transparent superhydrophobic coating",
+      "authors": [
+        "A. Hooda",
+        "M. S. Goyat",
+        "A. Kumar",
+        "R. Gupta"
+      ],
+      "year": 2018,
+      "journal": "Materials Letters",
+      "url": "https://doi.org/10.1016/j.matlet.2018.09.043",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+      "fulltext_status": "abstract_only",
+      "si_status": "not_retrieved",
+      "license": "not_verified",
+      "notes": "Publisher abstract retrieved through indexed publisher page; direct open returned 403. Spectral averaging range and sample label unknown. Authors also corroborated by UPES annual-report bibliography.",
+      "samples": [
+        {
+          "sample_label": "PS/TOS-SiO2 optimized coating (abstract)",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Porous V-shaped dyad morphology",
+          "structure_tags": [
+            "porous",
+            "silica_particles"
+          ],
+          "chemistry_description": "Polystyrene + triethoxyoctylsilane-modified silica",
+          "fluorinated": false,
+          "modifier": "Triethoxyoctylsilane (TOS)",
+          "fabrication_description": "Sol-gel and dip-pulling on glass; optimized speed/time",
+          "source_locator": "Publisher abstract",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 162,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 2,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "CA 162 ± 2°",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PS/TOS-SiO2 optimized coating (abstract)",
+              "condition": "as reported: PS/TOS-SiO2 optimized coating (abstract)"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 3,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": 1,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding/roll-off angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "SA 3 ± 1°",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PS/TOS-SiO2 optimized coating (abstract)",
+              "condition": "as reported: PS/TOS-SiO2 optimized coating (abstract)"
+            },
+            {
+              "property": "transmittance",
+              "value": 91.8,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": 0.5,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "average transmittance; spectral range not specified in abstract",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "average transmittance 91.8 ± 0.5%",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PS/TOS-SiO2 optimized coating (abstract)",
+              "condition": "as reported: PS/TOS-SiO2 optimized coating (abstract)"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "average_roughness",
+              "value": 65.39,
+              "unit": "nm",
+              "source_locator": "Abstract",
+              "evidence": "roughness 65.39 ± 6.7 nm",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+              "uncertainty": 6.7,
+              "original_sample_label": "PS/TOS-SiO2 optimized coating (abstract)"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "bare glass optical control (abstract)",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": null,
+          "structure_tags": [
+            "uncoated_control"
+          ],
+          "chemistry_description": "Glass",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "Uncoated",
+          "source_locator": "Publisher abstract",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+          "measurements": [
+            {
+              "property": "transmittance",
+              "value": 92.6,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": 0.2,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "average transmittance; spectral interval unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "bare glass 92.6 ± 0.2%",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0167577X18314198",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "bare glass optical control (abstract)",
+              "condition": "as reported: bare glass optical control (abstract)"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.matlet.2018.09.043",
+      "metadata_verified": true,
+      "canonical_title": "A facile approach to develop modified nano-silica embedded polystyrene based transparent superhydrophobic coating"
+    },
+    {
+      "doi": "10.1016/j.tsf.2021.138583",
+      "title": "Highly transparent and robust superhydrophobic coatings fabricated via a facile sol-gel process",
+      "authors": [
+        "Chong Ke",
+        "Chenhua Zhang",
+        "Xinguo Wu",
+        "Yongdong Jiang"
+      ],
+      "year": 2021,
+      "journal": "Thin Solid Films",
+      "url": "https://doi.org/10.1016/j.tsf.2021.138583",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0040609021000663",
+      "fulltext_status": "abstract_only",
+      "si_status": "not_retrieved",
+      "license": "not_verified",
+      "notes": "Publisher abstract/highlights retrieved through indexed publisher page; direct open returned 403. T and haze definitions and wavelengths not in accessible abstract. No numbers from cited works in Introduction were imported.",
+      "samples": [
+        {
+          "sample_label": "optimized SiO2 fluorosilane coating (abstract/highlights)",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Sol-gel silica rough coating",
+          "structure_tags": [
+            "silica",
+            "sol_gel"
+          ],
+          "chemistry_description": "Fluorosilane-modified silica",
+          "fluorinated": true,
+          "modifier": "Fluorosilane, exact molecule unresolved",
+          "fabrication_description": "Sol-gel deposition on glass and fluorosilane modification",
+          "source_locator": "Publisher Highlights and Abstract",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0040609021000663",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 154,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Highlights; Abstract",
+              "evidence": "maximum WCA of 154°",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0040609021000663",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "optimized SiO2 fluorosilane coating (abstract/highlights)",
+              "condition": "as reported: optimized SiO2 fluorosilane coating (abstract/highlights)"
+            },
+            {
+              "property": "transmittance",
+              "value": 91.6,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "reported optical transmittance; band and geometry unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Highlights",
+              "evidence": "transmittance of 91.6%",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0040609021000663",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "optimized SiO2 fluorosilane coating (abstract/highlights)",
+              "condition": "as reported: optimized SiO2 fluorosilane coating (abstract/highlights)"
+            },
+            {
+              "property": "haze",
+              "value": 2.41,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "reported haze; spectral weighting and instrument unspecified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Highlights",
+              "evidence": "haze of 2.41%",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0040609021000663",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "optimized SiO2 fluorosilane coating (abstract/highlights)",
+              "condition": "as reported: optimized SiO2 fluorosilane coating (abstract/highlights)"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.tsf.2021.138583",
+      "metadata_verified": true,
+      "canonical_title": "Highly transparent and robust superhydrophobic coatings fabricated via a facile sol-gel process"
+    },
+    {
+      "doi": "10.1016/j.jcis.2017.04.049",
+      "title": "Transparent and durable superhydrophobic coatings for anti-bioadhesion",
+      "authors": [
+        "Xia Zhao",
+        "Bo Yu",
+        "Junping Zhang"
+      ],
+      "year": 2017,
+      "journal": "Journal of Colloid and Interface Science",
+      "url": "https://doi.org/10.1016/j.jcis.2017.04.049",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0021979717304514",
+      "fulltext_status": "abstract_only",
+      "si_status": "not_retrieved",
+      "license": "not_verified",
+      "notes": "Publisher abstract retrieved through indexed publisher page; direct open returned 403. Glass substrate; silica nanotubes formed by sacrificial MWCNTs. No full-text or SI access claimed.",
+      "samples": [
+        {
+          "sample_label": "PDMS/silica nanotube coating (abstract)",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "Silica nanotubes templated on MWCNTs",
+          "structure_tags": [
+            "nanotubes",
+            "sacrificial_template"
+          ],
+          "chemistry_description": "Silica nanotubes modified by PDMS",
+          "fluorinated": false,
+          "modifier": "PDMS",
+          "fabrication_description": "Spray MWCNT@polysiloxane; calcine 500 C; PDMS CVD 200 C",
+          "source_locator": "Publisher abstract",
+          "source_url": "https://www.sciencedirect.com/science/article/pii/S0021979717304514",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 166.6,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "water contact angle = 166.6°",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0021979717304514",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PDMS/silica nanotube coating (abstract)",
+              "condition": "as reported: PDMS/silica nanotube coating (abstract)"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 1,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding/roll-off angle",
+              "liquid": "water",
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "sliding angle = 1°",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0021979717304514",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PDMS/silica nanotube coating (abstract)",
+              "condition": "as reported: PDMS/silica nanotube coating (abstract)"
+            },
+            {
+              "property": "transmittance",
+              "value": 83.1,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": 600,
+              "band_nm": null,
+              "definition": "reported coated-glass optical transmittance",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "83.1% at 600 nm",
+              "source_url": "https://www.sciencedirect.com/science/article/pii/S0021979717304514",
+              "method": "abstract_only",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "PDMS/silica nanotube coating (abstract)",
+              "condition": "as reported: PDMS/silica nanotube coating (abstract)"
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.jcis.2017.04.049",
+      "metadata_verified": true,
+      "canonical_title": "Transparent and durable superhydrophobic coatings for anti-bioadhesion"
+    },
+    {
+      "doi": "10.1038/s41598-019-43386-1",
+      "title": "Aerosol-assisted chemical vapour deposition of transparent superhydrophobic film by using mixed functional alkoxysilanes",
+      "authors": [
+        "Alessia Tombesi",
+        "Shuhui Li",
+        "Sanjayan Sathasivam",
+        "Kristopher Page",
+        "Frances L. Heale",
+        "Claudio Pettinari",
+        "Claire J. Carmalt",
+        "Ivan P. Parkin"
+      ],
+      "year": 2019,
+      "journal": "Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-019-43386-1",
+      "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+      "fulltext_status": "full_text_read",
+      "si_status": "linked_not_retrieved",
+      "license": "CC-BY-4.0",
+      "notes": "Primary article read by direct publisher HTTP. Web reader returned identity redirect. Do not confuse relative visible-light loss with absolute transmission. Main text explicitly quotes some SI morphology numbers; SI itself was not read.",
+      "samples": [
+        {
+          "sample_label": "MPS lower layer",
+          "origin": "artificial",
+          "substrate": "glass (SiO2 barrier glass)",
+          "structure_description": "Silica nanocubes",
+          "structure_tags": [
+            "dual_scale",
+            "AACVD"
+          ],
+          "chemistry_description": "MPS-derived silica",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "AACVD MPS at 450 C",
+          "source_locator": "Results; Table 2",
+          "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 90,
+              "unit": "deg",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Table 2",
+              "evidence": "CA around 90°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS lower layer",
+              "condition": "as reported: MPS lower layer"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "nanocube_size",
+              "value": [
+                20,
+                100
+              ],
+              "unit": "nm",
+              "source_locator": "Results; Figure 2a,b",
+              "evidence": "size range at 20–100 nm",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "original_sample_label": "MPS lower layer"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "a,b",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "MPS lower layer silica nanocubes",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS lower layer"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "MPS-TEOS two layers",
+          "origin": "artificial",
+          "substrate": "glass (SiO2 barrier glass)",
+          "structure_description": "AACVD silica micro/nanoparticle layers",
+          "structure_tags": [
+            "dual_scale",
+            "AACVD"
+          ],
+          "chemistry_description": "MPS and TEOS derived silica",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "MPS450 C and TEOS350 C AACVD",
+          "source_locator": "Results; Table 2",
+          "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 122,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Table 2",
+              "evidence": "contact angle of 122°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS two layers",
+              "condition": "as reported: MPS-TEOS two layers"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro_nano",
+              "parameter": "TEOS_layer_particle_size",
+              "value": [
+                300,
+                1000
+              ],
+              "unit": "nm",
+              "source_locator": "Results; Figure 2c,d",
+              "evidence": "300 nm–1 μm range",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "original_sample_label": "MPS-TEOS two layers"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "c,d",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "Two-layer surface with TEOS particle clusters",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS-TEOS two layers"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "MPS-TEOS-POTS; 5 min per layer",
+          "origin": "artificial",
+          "substrate": "glass (SiO2 barrier glass)",
+          "structure_description": "AACVD silica micro/nanoparticle layers",
+          "structure_tags": [
+            "dual_scale",
+            "AACVD"
+          ],
+          "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+          "fluorinated": true,
+          "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+          "fabrication_description": "AACVD at MPS450 C/TEOS350 C/POTS270 C; 0.9 M precursors",
+          "source_locator": "Results; Table 2; Figures 3–5",
+          "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 165,
+              "unit": "deg",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Table 2; Figure 3",
+              "evidence": "water CA around 165°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer",
+              "condition": "as prepared; MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 0.5,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding angle",
+              "liquid": "water",
+              "droplet_volume_ul": 15,
+              "source_locator": "Results; Table 2 discussion",
+              "evidence": "lower SA of 0.5°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "tilted drop; digital angle level; five positions",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer",
+              "condition": "as prepared; MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "property": "transmittance",
+              "value": 90,
+              "unit": "%",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "abstract-reported visible transparency; exact band, averaging and baseline not specified",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "source_locator": "Abstract",
+              "evidence": "transparency of 90% in the visible light region",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "Shimadzu UV–VIS2600",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer",
+              "condition": "as prepared; MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 150,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Figure 9b",
+              "evidence": "5 cycles: CA 150°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 5 cycles",
+              "condition": "MPS-TEOS-POTS; 5 min per layer; abrasion 5 cycles"
+            },
+            {
+              "property": "sliding_angle",
+              "value": 3,
+              "unit": "deg",
+              "qualifier": "approximately",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "water sliding angle",
+              "liquid": "water",
+              "droplet_volume_ul": 15,
+              "source_locator": "Results; Figure 9b",
+              "evidence": "sliding angle around 3°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "tilted drop; digital angle level; five positions",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 5 cycles",
+              "condition": "MPS-TEOS-POTS; 5 min per layer; abrasion 5 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 138,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Figure 9b",
+              "evidence": "10 cycles: CA 138°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 10 cycles",
+              "condition": "MPS-TEOS-POTS; 5 min per layer; abrasion 10 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 120,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Figure 9b",
+              "evidence": "15 cycles: CA 120°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 15 cycles",
+              "condition": "MPS-TEOS-POTS; 5 min per layer; abrasion 15 cycles"
+            },
+            {
+              "property": "water_static_contact_angle",
+              "value": 90,
+              "unit": "deg",
+              "qualifier": "=",
+              "uncertainty": null,
+              "wavelength_nm": null,
+              "band_nm": null,
+              "definition": "static water contact angle",
+              "liquid": "water",
+              "droplet_volume_ul": 7,
+              "source_locator": "Results; Figure 9b",
+              "evidence": "20 cycles: CA 90°",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "method": "FTA1000; five positions averaged",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 20 cycles",
+              "condition": "MPS-TEOS-POTS; 5 min per layer; abrasion 20 cycles"
+            }
+          ],
+          "structures": [
+            {
+              "scale": "micro",
+              "parameter": "maximum_peak_height",
+              "value": 2.17,
+              "unit": "um",
+              "source_locator": "Results; referring to supplementary Figure S3",
+              "evidence": "maximum peak height of 2.17 μm",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "e,f",
+              "modality": "SEM",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "Final fluorosilane-terminated three-layer surface",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "figure_label": "Figure 5",
+              "subpanel": null,
+              "modality": "UV_Vis_spectrum",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "5, 6, 7 and 10 min layer-deposition spectra plus glass control",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "figure_label": "Figure 6",
+              "subpanel": null,
+              "modality": "FTIR",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "Lower, middle and top layers",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer"
+            },
+            {
+              "figure_label": "Figure 7",
+              "subpanel": null,
+              "modality": "XPS",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "caption": "Survey and elemental high-resolution spectra",
+              "sample_match": "explicit",
+              "license": "CC-BY-4.0",
+              "original_sample_label": "MPS-TEOS-POTS; 5 min per layer"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null,
+          "source_sample_records": [
+            {
+              "sample_label": "MPS-TEOS-POTS; 5 min per layer",
+              "origin": "artificial",
+              "substrate": "glass (SiO2 barrier glass)",
+              "structure_description": "AACVD silica micro/nanoparticle layers",
+              "structure_tags": [
+                "dual_scale",
+                "AACVD"
+              ],
+              "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+              "fluorinated": true,
+              "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+              "fabrication_description": "AACVD at MPS450 C/TEOS350 C/POTS270 C; 0.9 M precursors",
+              "source_locator": "Results; Table 2; Figures 3–5",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 5 cycles",
+              "origin": "artificial",
+              "substrate": "glass (SiO2 barrier glass)",
+              "structure_description": "AACVD silica micro/nanoparticle layers",
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+              "fluorinated": true,
+              "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+              "fabrication_description": "P1000 sandpaper abrasion; coating face down; orthogonal 20 cm strokes",
+              "source_locator": "Results; Figure 9b",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 10 cycles",
+              "origin": "artificial",
+              "substrate": "glass (SiO2 barrier glass)",
+              "structure_description": "AACVD silica micro/nanoparticle layers",
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+              "fluorinated": true,
+              "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+              "fabrication_description": "P1000 sandpaper abrasion; coating face down; orthogonal 20 cm strokes",
+              "source_locator": "Results; Figure 9b",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 15 cycles",
+              "origin": "artificial",
+              "substrate": "glass (SiO2 barrier glass)",
+              "structure_description": "AACVD silica micro/nanoparticle layers",
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+              "fluorinated": true,
+              "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+              "fabrication_description": "P1000 sandpaper abrasion; coating face down; orthogonal 20 cm strokes",
+              "source_locator": "Results; Figure 9b",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            },
+            {
+              "sample_label": "MPS-TEOS-POTS; 5 min per layer; abrasion 20 cycles",
+              "origin": "artificial",
+              "substrate": "glass (SiO2 barrier glass)",
+              "structure_description": "AACVD silica micro/nanoparticle layers",
+              "structure_tags": [
+                "abrasion_series"
+              ],
+              "chemistry_description": "MPS-derived silica / TEOS-derived silica / POTS",
+              "fluorinated": true,
+              "modifier": "1H,1H,2H,2H-perfluorooctyltriethoxysilane (POTS)",
+              "fabrication_description": "P1000 sandpaper abrasion; coating face down; orthogonal 20 cm strokes",
+              "source_locator": "Results; Figure 9b",
+              "source_url": "https://www.nature.com/articles/s41598-019-43386-1",
+              "sample_entity_type": "reported_material_or_condition",
+              "physical_specimen_count": null
+            }
+          ],
+          "notes": "Abrasion 5/10/15/20-cycle values are measurement conditions of the reported 5 min-per-layer formulation, not additional material samples. Physical specimen count is unresolved."
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.1038%2Fs41598-019-43386-1",
+      "metadata_verified": true,
+      "canonical_title": "Aerosol-assisted chemical vapour deposition of transparent superhydrophobic film by using mixed functional alkoxysilanes"
+    }
+  ]
+}

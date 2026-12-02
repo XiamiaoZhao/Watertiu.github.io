@@ -1,0 +1,2 @@
+# Core build, metadata search and validation use Python standard library.
+PyMuPDF>=1.24

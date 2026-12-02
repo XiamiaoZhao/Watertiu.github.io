@@ -1,0 +1,1166 @@
+{
+  "extraction_date": "2026-12-01",
+  "extractor": "Codex agent; manual human review pending",
+  "papers": [
+    {
+      "doi": "10.3390/ma18245601",
+      "title": "Concertation of Anti-Reflective, Superhydrophobic Surface Based on Rational Assembly of Dual-Size Silica",
+      "authors": [
+        "Lu Xu",
+        "Lei Niu",
+        "Shuqun Chen",
+        "Ting He",
+        "Junshu Wu",
+        "Jianbo Ai",
+        "Yongli Li"
+      ],
+      "year": 2025,
+      "journal": "Materials",
+      "url": "https://www.mdpi.com/1996-1944/18/24/5601",
+      "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+      "fulltext_status": "open_fulltext_read",
+      "si_status": "open_supplement_downloaded",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": "Full article read. No assumed Cassie state. The haze method citation EN 673 in section 2.5 requires verification. Sections 3.3 and 4 report baseline 95.24%/0.97%; section 3.5 reports post-treatment 95.64%/1.21%; these are not merged. Particle fractions are not inferred from an optimal range. Figure 3d bar heights appear inconsistent with baseline numerical summary. Figure 3e y-axis T_regular/T_total is inconsistent with caption haze; digitized curves quarantined for review. SEM crops are machine-input candidates only after panel and scale review.",
+      "samples": [
+        {
+          "sample_label": "bare_glass",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "uncoated flat substrate",
+          "structure_tags": [
+            "flat_control"
+          ],
+          "chemistry_description": "unmodified substrate",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "uncoated control",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 7,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.2",
+              "evidence": "water_static_contact_angle: 7 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "visible_mean_transmittance",
+              "value": 90.1,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Section 3.3; Figure 3d",
+              "evidence": "visible_mean_transmittance: 90.1 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "ISO 13468-2 D65 photopic-weighted total visible transmittance; integrating sphere",
+              "wavelength_nm": null,
+              "band_nm": "380–780",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": false,
+              "uncertainty": null
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "FAS17_flat_glass",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "uncoated flat substrate",
+          "structure_tags": [
+            "flat_control"
+          ],
+          "chemistry_description": "FAS-17 passivated substrate",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "FAS-17 vapor passivation; flat control",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 114,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.2",
+              "evidence": "water_static_contact_angle: 114 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "single_size_20nm",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "single_nanoscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 126,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.2; Figure 2b",
+              "evidence": "water_static_contact_angle: 126 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "haze",
+              "value": 1.5,
+              "unit": "percent",
+              "qualifier": "<",
+              "source_locator": "Section 3.2; Figure 2a",
+              "evidence": "haze: 1.5 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "c",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "SEM, 20 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "g",
+              "modality": "AFM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "AFM, 20 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "single_size_50nm",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "single_nanoscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "haze",
+              "value": 1.5,
+              "unit": "percent",
+              "qualifier": "<",
+              "source_locator": "Section 3.2; Figure 2a",
+              "evidence": "haze: 1.5 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 50,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 50 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "d",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "SEM, 50 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "h",
+              "modality": "AFM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "AFM, 50 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "single_size_70nm",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "single_nanoscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 141,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.2; Figure 2b",
+              "evidence": "water_static_contact_angle: 141 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "haze",
+              "value": 1.5,
+              "unit": "percent",
+              "qualifier": "<",
+              "source_locator": "Section 3.2; Figure 2a",
+              "evidence": "haze: 1.5 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 70,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 70 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "e",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "SEM, 70 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "i",
+              "modality": "AFM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "AFM, 70 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "single_size_90nm",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "single_nanoscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 90,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 90 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "f",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "SEM, 90 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            },
+            {
+              "figure_label": "Figure 2",
+              "subpanel": "j",
+              "modality": "AFM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g002.png",
+              "caption": "AFM, 90 nm single-size silica coating (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig2.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "S20_50",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "random_multiscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "haze",
+              "value": 1.0,
+              "unit": "percent",
+              "qualifier": "<",
+              "source_locator": "Section 3.3; Figure 3d–e",
+              "evidence": "haze: 1.0 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 50,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 50 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "roughness_Ra",
+              "value": 16.7,
+              "unit": "nm",
+              "source_locator": "Section 3.3; Figure 4",
+              "evidence": "Ra 16.7 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_AFM"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "a",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "SEM, S20/50 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_a.png",
+              "width_px": 984,
+              "height_px": 732,
+              "scale_bar_nm": 500,
+              "crop_box_px": [
+                24,
+                18,
+                1008,
+                750
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "d",
+              "modality": "AFM_3D",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_3D, S20/50 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_d.png",
+              "width_px": 984,
+              "height_px": 680,
+              "scale_bar_nm": null,
+              "crop_box_px": [
+                24,
+                790,
+                1008,
+                1470
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "g",
+              "modality": "AFM_profile",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_profile, S20/50 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "spectra": [
+            {
+              "property": "reported_Tregular_over_Ttotal_ratio",
+              "path": "spectra/digitized/ma18245601_fig3e_S20_50.csv",
+              "x_unit": "nm",
+              "y_unit": "percent",
+              "source_locator": "Figure 3e",
+              "source_type": "B",
+              "method": "calibrated_color_pixel_digitization",
+              "notes": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "review_status": "needs_human_review",
+              "point_count": 95
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "S20_70",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "random_multiscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 153,
+              "unit": "deg",
+              "qualifier": "author_reported_maximum",
+              "source_locator": "Section 3.3; Figure 3a; Conclusion 1",
+              "evidence": "water_static_contact_angle: 153 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "sliding_angle",
+              "value": 3,
+              "unit": "deg",
+              "qualifier": "author_reported_minimum",
+              "source_locator": "Section 3.3; Figure 3a; Conclusion 1",
+              "evidence": "sliding_angle: 3 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "water sliding angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "visible_mean_transmittance",
+              "value": 95.24,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Conclusion 1; Abstract",
+              "evidence": "visible_mean_transmittance: 95.24 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "ISO 13468-2 D65 photopic-weighted total visible transmittance; integrating sphere",
+              "wavelength_nm": null,
+              "band_nm": "380–780",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": false,
+              "uncertainty": null
+            },
+            {
+              "property": "haze",
+              "value": 0.97,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Conclusion 1; Abstract",
+              "evidence": "haze: 0.97 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 70,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 70 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "roughness_Ra",
+              "value": 18.4,
+              "unit": "nm",
+              "source_locator": "Section 3.3; Figure 4",
+              "evidence": "Ra 18.4 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_AFM"
+            },
+            {
+              "scale": "nano",
+              "parameter": "coating_thickness",
+              "value": 130,
+              "unit": "nm",
+              "qualifier": "approximately",
+              "source_locator": "Section 3.3; Figure S6",
+              "evidence": "coating thickness around 130 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_AFM"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "b",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "SEM, S20/70 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_b.png",
+              "width_px": 974,
+              "height_px": 732,
+              "scale_bar_nm": 500,
+              "crop_box_px": [
+                1019,
+                18,
+                1993,
+                750
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "e",
+              "modality": "AFM_3D",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_3D, S20/70 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_e.png",
+              "width_px": 974,
+              "height_px": 680,
+              "scale_bar_nm": null,
+              "crop_box_px": [
+                1019,
+                790,
+                1993,
+                1470
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "h",
+              "modality": "AFM_profile",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_profile, S20/70 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "spectra": [
+            {
+              "property": "reported_Tregular_over_Ttotal_ratio",
+              "path": "spectra/digitized/ma18245601_fig3e_S20_70.csv",
+              "x_unit": "nm",
+              "y_unit": "percent",
+              "source_locator": "Figure 3e",
+              "source_type": "B",
+              "method": "calibrated_color_pixel_digitization",
+              "notes": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "review_status": "needs_human_review",
+              "point_count": 98
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "S20_90",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "random_multiscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "haze",
+              "value": 7.3,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Section 3.3; Figure 3e",
+              "evidence": "haze: 7.3 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 90,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 90 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "roughness_Ra",
+              "value": 25.3,
+              "unit": "nm",
+              "source_locator": "Section 3.3; Figure 4",
+              "evidence": "Ra 25.3 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_AFM"
+            }
+          ],
+          "figures": [
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "c",
+              "modality": "SEM",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "SEM, S20/90 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_c.png",
+              "width_px": 972,
+              "height_px": 732,
+              "scale_bar_nm": 500,
+              "crop_box_px": [
+                2005,
+                18,
+                2977,
+                750
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "f",
+              "modality": "AFM_3D",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_3D, S20/90 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology",
+              "processed_path": "images/processed/ma18245601_fig4_f.png",
+              "width_px": 972,
+              "height_px": 680,
+              "scale_bar_nm": null,
+              "crop_box_px": [
+                2005,
+                790,
+                2977,
+                1470
+              ]
+            },
+            {
+              "figure_label": "Figure 4",
+              "subpanel": "i",
+              "modality": "AFM_profile",
+              "source_url": "https://mdpi-res.com/materials/materials-18-05601/article_deploy/html/images/materials-18-05601-g004.png",
+              "caption": "AFM_profile, S20/90 (caption-matched)",
+              "sample_match": "explicit_caption",
+              "license": "CC BY 4.0",
+              "original_path": "images/original/ma18245601_fig4.png",
+              "role": "model_input_morphology"
+            }
+          ],
+          "spectra": [
+            {
+              "property": "reported_Tregular_over_Ttotal_ratio",
+              "path": "spectra/digitized/ma18245601_fig3e_S20_90.csv",
+              "x_unit": "nm",
+              "y_unit": "percent",
+              "source_locator": "Figure 3e",
+              "source_type": "B",
+              "method": "calibrated_color_pixel_digitization",
+              "notes": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "review_status": "needs_human_review",
+              "point_count": 98
+            }
+          ],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "S20_70_on_PMMA",
+          "origin": "artificial",
+          "substrate": "PMMA",
+          "structure_description": "SiO2 nanoparticles within semi-hydrolyzed silica binder",
+          "structure_tags": [
+            "random_multiscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "Stober silica; dip coating 60 s, withdrawal 1200 um/s, two coats 10 min apart; FAS-17 vapor 70 C 4 h",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 151,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.5; Figure 9a",
+              "evidence": "water_static_contact_angle: 151 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            },
+            {
+              "property": "visible_mean_transmittance",
+              "value": 95.31,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Section 3.5; Figure 9b",
+              "evidence": "visible_mean_transmittance: 95.31 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "ISO 13468-2 D65 photopic-weighted total visible transmittance; integrating sphere",
+              "wavelength_nm": null,
+              "band_nm": "380–780",
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": false,
+              "uncertainty": null
+            },
+            {
+              "property": "haze",
+              "value": 0.89,
+              "unit": "percent",
+              "qualifier": "=",
+              "source_locator": "Section 3.5; Figure 9b",
+              "evidence": "haze: 0.89 percent",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "paper-reported haze; method citation needs review",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": null,
+              "droplet_volume_ul": null,
+              "replicate_count": null,
+              "replicate_count_qualifier": null,
+              "substrate_normalized": null,
+              "uncertainty": null
+            }
+          ],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 70,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 70 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "bare_PMMA",
+          "origin": "artificial",
+          "substrate": "PMMA",
+          "structure_description": "uncoated flat substrate",
+          "structure_tags": [
+            "flat_control"
+          ],
+          "chemistry_description": "unmodified substrate",
+          "fluorinated": false,
+          "modifier": null,
+          "fabrication_description": "uncoated control",
+          "source_locator": "Sections 2.2–2.5; 3.2–3.3",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [
+            {
+              "property": "water_static_contact_angle",
+              "value": 69,
+              "unit": "deg",
+              "qualifier": "=",
+              "source_locator": "Section 3.5; Figure 9a",
+              "evidence": "water_static_contact_angle: 69 deg",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "direct_text",
+              "source_type": "A",
+              "review_status": "needs_human_review",
+              "definition": "static apparent water contact angle",
+              "wavelength_nm": null,
+              "band_nm": null,
+              "liquid": "water",
+              "droplet_volume_ul": 50,
+              "replicate_count": 3,
+              "replicate_count_qualifier": "at_least",
+              "substrate_normalized": null,
+              "uncertainty": null,
+              "replicate_unit": "positions_per_sample",
+              "independent_specimen_count": null
+            }
+          ],
+          "structures": [],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        },
+        {
+          "sample_label": "S20_70_without_SHS",
+          "origin": "artificial",
+          "substrate": "glass",
+          "structure_description": "SiO2 nanoparticles without SHS binder",
+          "structure_tags": [
+            "random_multiscale_structure"
+          ],
+          "chemistry_description": "FAS-17 passivated silica",
+          "fluorinated": true,
+          "modifier": "FAS-17",
+          "fabrication_description": "matched S20/70 control omitting SHS; Figure 5c",
+          "source_locator": "Section 3.4; Figure 5c",
+          "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+          "measurements": [],
+          "structures": [
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 20,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 20 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            },
+            {
+              "scale": "nano",
+              "parameter": "particle_diameter",
+              "value": 70,
+              "unit": "nm",
+              "source_locator": "Sections 2.2,2.4",
+              "evidence": "nominal silica diameter 70 nm",
+              "source_url": "https://www.mdpi.com/1996-1944/18/24/5601",
+              "method": "author_reported_nominal_synthesis_size"
+            }
+          ],
+          "figures": [],
+          "sample_entity_type": "reported_material_or_condition",
+          "physical_specimen_count": null
+        }
+      ],
+      "metadata_source": "https://api.crossref.org/works/10.3390%2Fma18245601",
+      "metadata_verified": true,
+      "canonical_title": "Concertation of Anti-Reflective, Superhydrophobic Surface Based on Rational Assembly of Dual-Size Silica"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿category,value,count
+origin,artificial,52
+origin,synthetic_control,2
+origin,natural,4
+origin,synthetic_bioinspired,1
+origin,natural_paired_conditions,2
+origin,natural_modified,1
+substrate,quartz glass,7
+substrate,glass,36
+substrate,quartz wafer,4
+substrate,PMMA,2
+substrate,PET,2
+substrate,glass (SiO2 barrier glass),3
+substrate,cicada wing,7
+substrate,soda lime glass,1
+structure_tags_json,"[""layer_by_layer"",""nanoscale_roughness""]",6
+structure_tags_json,"[""silica_particles"",""rough_composite""]",5
+structure_tags_json,"[""soot_template"",""porous_shell""]",3
+structure_tags_json,"[""hierarchical"",""nanoporous"",""silica_particles""]",1
+structure_tags_json,"[""uncoated_control""]",2
+structure_tags_json,"[""micro_nano_grooves"",""soot_template""]",1
+structure_tags_json,"[""single_nanoscale_structure""]",4
+structure_tags_json,"[""random_multiscale_structure""]",5
+structure_tags_json,"[""flat_control""]",3
+structure_tags_json,"[""planar_control""]",2
+structure_tags_json,"[""sol_gel_control""]",1
+structure_tags_json,"[""dual_scale"",""AACVD""]",3
+structure_tags_json,"[""nanotubes"",""sacrificial_template""]",1
+structure_tags_json,"[""nanocones"",""natural_wax""]",2
+structure_tags_json,"[""nanopillars"",""natural_wax""]",1
+structure_tags_json,"[""inclined_nanocones"",""random_array""]",1
+structure_tags_json,"[""smooth""]",2
+structure_tags_json,"[""particle_composite"",""microcavities""]",3
+structure_tags_json,"[""resin_control""]",1
+structure_tags_json,"[""capped_nanocones"",""hexagonal_array"",""index_matching_control""]",1
+structure_tags_json,"[""abrasion_series""]",1
+structure_tags_json,"[""nanoprotuberances"",""disordered""]",1
+structure_tags_json,"[""silica_particles"",""porous""]",1
+structure_tags_json,"[""silica"",""sol_gel""]",1
+structure_tags_json,"[""optical_state_control""]",3
+structure_tags_json,"[""plasma_treated"",""micro_nano_grooves""]",1
+structure_tags_json,"[""abrasion_series"",""bulk_porosity""]",1
+structure_tags_json,"[""porous"",""silica_particles""]",1
+structure_tags_json,"[""nanopillars"",""conformal_oxide""]",1
+structure_tags_json,"[""bulk_porosity"",""polymer_foam""]",1
+structure_tags_json,"[""nanoprotuberances"",""ordered""]",1
+structure_tags_json,"[""silica_particles""]",1

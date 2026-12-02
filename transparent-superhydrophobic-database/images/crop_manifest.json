@@ -1,0 +1,122 @@
+[
+  {
+    "figure": 4,
+    "subpanel": "a",
+    "sample_label": "S20_50",
+    "crop_box_px": [
+      24,
+      18,
+      1008,
+      750
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_a.png",
+    "width_px": 984,
+    "height_px": 732,
+    "scale_bar_nm": 500,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  },
+  {
+    "figure": 4,
+    "subpanel": "d",
+    "sample_label": "S20_50",
+    "crop_box_px": [
+      24,
+      790,
+      1008,
+      1470
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_d.png",
+    "width_px": 984,
+    "height_px": 680,
+    "scale_bar_nm": null,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  },
+  {
+    "figure": 4,
+    "subpanel": "b",
+    "sample_label": "S20_70",
+    "crop_box_px": [
+      1019,
+      18,
+      1993,
+      750
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_b.png",
+    "width_px": 974,
+    "height_px": 732,
+    "scale_bar_nm": 500,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  },
+  {
+    "figure": 4,
+    "subpanel": "e",
+    "sample_label": "S20_70",
+    "crop_box_px": [
+      1019,
+      790,
+      1993,
+      1470
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_e.png",
+    "width_px": 974,
+    "height_px": 680,
+    "scale_bar_nm": null,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  },
+  {
+    "figure": 4,
+    "subpanel": "c",
+    "sample_label": "S20_90",
+    "crop_box_px": [
+      2005,
+      18,
+      2977,
+      750
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_c.png",
+    "width_px": 972,
+    "height_px": 732,
+    "scale_bar_nm": 500,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  },
+  {
+    "figure": 4,
+    "subpanel": "f",
+    "sample_label": "S20_90",
+    "crop_box_px": [
+      2005,
+      790,
+      2977,
+      1470
+    ],
+    "source_path": "images/original/ma18245601_fig4.png",
+    "output_path": "images/processed/ma18245601_fig4_f.png",
+    "width_px": 972,
+    "height_px": 680,
+    "scale_bar_nm": null,
+    "operation": "rectangular_crop_only; original preserved; scale bar retained; no enhancement",
+    "review_status": "needs_human_review",
+    "license": "CC BY 4.0",
+    "source_url": "https://www.mdpi.com/1996-1944/18/24/5601"
+  }
+]

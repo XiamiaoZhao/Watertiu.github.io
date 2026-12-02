@@ -1,0 +1,3413 @@
+{
+  "retrieved_at": "2026-12-01",
+  "provider": "Crossref REST API",
+  "records": {
+    "10.1016/j.apsusc.2016.06.049": {
+      "DOI": "10.1016/j.apsusc.2016.06.049",
+      "title": [
+        "Limiting hydrophobic behavior and reflectance response of dragonfly and damselfly wings"
+      ],
+      "author": [
+        {
+          "given": "Swati Nawami",
+          "family": "Aideo",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1750-7620",
+          "authenticated-orcid": false,
+          "given": "Dambarudhar",
+          "family": "Mohanta",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Applied Surface Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            11
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            11
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1016/j.apsusc.2016.06.049",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2016-11-01T00:00:00Z",
+            "timestamp": 1477958400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0169433216312764?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0169433216312764?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    },
+    "10.1016/j.jcis.2017.04.049": {
+      "DOI": "10.1016/j.jcis.2017.04.049",
+      "title": [
+        "Transparent and durable superhydrophobic coatings for anti-bioadhesion"
+      ],
+      "author": [
+        {
+          "given": "Xia",
+          "family": "Zhao",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bo",
+          "family": "Yu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Junping",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Journal of Colloid and Interface Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            9
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2017,
+            9
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1016/j.jcis.2017.04.049",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                9,
+                1
+              ]
+            ],
+            "date-time": "2017-09-01T00:00:00Z",
+            "timestamp": 1504224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0021979717304514?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0021979717304514?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    },
+    "10.1016/j.matchemphys.2026.133016": {
+      "DOI": "10.1016/j.matchemphys.2026.133016",
+      "title": [
+        "Transparent superhydrophobic composite coating via in-situ polymerization of modified hollow silica"
+      ],
+      "author": [
+        {
+          "given": "Youting",
+          "family": "Rong",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9476-5271",
+          "authenticated-orcid": false,
+          "given": "Benfeng",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sian",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jingjing",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiatao",
+          "family": "Luo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jie",
+          "family": "Zhu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yumeng",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhao",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Ren",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Feifan",
+          "family": "Chang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cuiping",
+          "family": "Ji",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Li",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chen",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lu",
+          "family": "Jin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guoying",
+          "family": "Wei",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Materials Chemistry and Physics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            11
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1016/j.matchemphys.2026.133016",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2026,
+                11,
+                1
+              ]
+            ],
+            "date-time": "2026-11-01T00:00:00Z",
+            "timestamp": 1793491200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0254058426010102?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0254058426010102?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    },
+    "10.1016/j.matlet.2018.09.043": {
+      "DOI": "10.1016/j.matlet.2018.09.043",
+      "title": [
+        "A facile approach to develop modified nano-silica embedded polystyrene based transparent superhydrophobic coating"
+      ],
+      "author": [
+        {
+          "given": "Amrita",
+          "family": "Hooda",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "M.S.",
+          "family": "Goyat",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Adesh",
+          "family": "Kumar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rajeev",
+          "family": "Gupta",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Materials Letters"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            12
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            12
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1016/j.matlet.2018.09.043",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                1
+              ]
+            ],
+            "date-time": "2018-12-01T00:00:00Z",
+            "timestamp": 1543622400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0167577X18314198?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0167577X18314198?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    },
+    "10.1016/j.tsf.2021.138583": {
+      "DOI": "10.1016/j.tsf.2021.138583",
+      "title": [
+        "Highly transparent and robust superhydrophobic coatings fabricated via a facile sol-gel process"
+      ],
+      "author": [
+        {
+          "given": "Chong",
+          "family": "Ke",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chenhua",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xinguo",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongdong",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Thin Solid Films"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            4
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2021,
+            4
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1016/j.tsf.2021.138583",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/legal/tdmrep-license"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-017"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-012"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                4,
+                1
+              ]
+            ],
+            "date-time": "2021-04-01T00:00:00Z",
+            "timestamp": 1617235200000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-004"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0040609021000663?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:S0040609021000663?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ]
+    },
+    "10.1021/acsami.5b08743": {
+      "DOI": "10.1021/acsami.5b08743",
+      "title": [
+        "Cicada-Wing-Inspired Self-Cleaning Antireflection Coatings on Polymer Substrates"
+      ],
+      "author": [
+        {
+          "given": "Ying-Chu",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 250 Kuo-Kuang Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhe-Sheng",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 250 Kuo-Kuang Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hongta",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 250 Kuo-Kuang Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "ACS Applied Materials &amp; Interfaces"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2015,
+            11,
+            5
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            11,
+            5
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2015,
+            11,
+            18
+          ]
+        ]
+      },
+      "publisher": "American Chemical Society (ACS)",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1021/acsami.5b08743",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/acsami.5b08743",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1021/acsanm.9b02301": {
+      "DOI": "10.1021/acsanm.9b02301",
+      "title": [
+        "Dragonfly-Wing-Inspired Inclined Irregular Conical Structures for Broadband Omnidirectional Antireflection Coatings"
+      ],
+      "author": [
+        {
+          "given": "Chen-Yu",
+          "family": "Chien",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 145 Xingda Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yu-Han",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 145 Xingda Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ru-Yu",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 145 Xingda Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-5822-1469",
+          "authenticated-orcid": true,
+          "given": "Hongta",
+          "family": "Yang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering, National Chung Hsing University, 145 Xingda Road, Taichung 40227, Taiwan"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "ACS Applied Nano Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            19
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            12,
+            19
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2020,
+            1,
+            24
+          ]
+        ]
+      },
+      "publisher": "American Chemical Society (ACS)",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1021/acsanm.9b02301",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2019-12-19T00:00:00Z",
+            "timestamp": 1576713600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-029"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2019-12-19T00:00:00Z",
+            "timestamp": 1576713600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-037"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                12,
+                19
+              ]
+            ],
+            "date-time": "2019-12-19T00:00:00Z",
+            "timestamp": 1576713600000
+          },
+          "content-version": "stm-asf",
+          "delay-in-days": 0,
+          "URL": "https://doi.org/10.15223/policy-045"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/acsanm.9b02301",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1021/cm903831c": {
+      "DOI": "10.1021/cm903831c",
+      "title": [
+        "Photo-Controlled Wettability Switching by Conformal Coating of Nanoscale Topographies with Ultrathin Oxide Films"
+      ],
+      "author": [
+        {
+          "given": "Jari",
+          "family": "Malm",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Inorganic Chemistry, Department of Chemistry, Aalto University, P.O. Box 16100 (Kemistintie 1 A), FI-00076 AALTO, Espoo, Finland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elina",
+          "family": "Sahramo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Inorganic Chemistry, Department of Chemistry, Aalto University, P.O. Box 16100 (Kemistintie 1 A), FI-00076 AALTO, Espoo, Finland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maarit",
+          "family": "Karppinen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Inorganic Chemistry, Department of Chemistry, Aalto University, P.O. Box 16100 (Kemistintie 1 A), FI-00076 AALTO, Espoo, Finland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Robin H. A.",
+          "family": "Ras",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Molecular Materials, Department of Applied Physics, Aalto University, P.O. Box 15100 (Puumiehenkuja 2), FI-00076 AALTO, Espoo, Finland"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Chemistry of Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2010,
+            4,
+            30
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2010,
+            4,
+            30
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2010,
+            6,
+            8
+          ]
+        ]
+      },
+      "publisher": "American Chemical Society (ACS)",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1021/cm903831c",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://pubs.acs.org/doi/pdf/10.1021/cm903831c",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1038/s41598-017-15287-8": {
+      "DOI": "10.1038/s41598-017-15287-8",
+      "title": [
+        "Transparent, abrasion-insensitive superhydrophobic coatings for real-world applications"
+      ],
+      "author": [
+        {
+          "given": "Dorothea",
+          "family": "Helmer",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nico",
+          "family": "Keller",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Frederik",
+          "family": "Kotz",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Friederike",
+          "family": "Stolz",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Christian",
+          "family": "Greiner",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tobias M.",
+          "family": "Nargang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kai",
+          "family": "Sachsenheimer",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3955-0291",
+          "authenticated-orcid": false,
+          "given": "Bastian E.",
+          "family": "Rapp",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            8
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            8
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1038/s41598-017-15287-8",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2017-11-08T00:00:00Z",
+            "timestamp": 1510099200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2017,
+                11,
+                8
+              ]
+            ],
+            "date-time": "2017-11-08T00:00:00Z",
+            "timestamp": 1510099200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41598-017-15287-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-017-15287-8",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-017-15287-8.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1038/s41598-018-37016-5": {
+      "DOI": "10.1038/s41598-018-37016-5",
+      "title": [
+        "Facile fabrication and mechanistic understanding of a transparent reversible superhydrophobic – superhydrophilic surface"
+      ],
+      "author": [
+        {
+          "given": "B.",
+          "family": "Majhy",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "R.",
+          "family": "Iqbal",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "A. K.",
+          "family": "Sen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            21
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            21
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1038/s41598-018-37016-5",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2018-12-21T00:00:00Z",
+            "timestamp": 1545350400000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                12,
+                21
+              ]
+            ],
+            "date-time": "2018-12-21T00:00:00Z",
+            "timestamp": 1545350400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41598-018-37016-5.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-018-37016-5",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-018-37016-5.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1038/s41598-019-43386-1": {
+      "DOI": "10.1038/s41598-019-43386-1",
+      "title": [
+        "Aerosol-assisted chemical vapour deposition of transparent superhydrophobic film by using mixed functional alkoxysilanes"
+      ],
+      "author": [
+        {
+          "given": "Alessia",
+          "family": "Tombesi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shuhui",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sanjayan",
+          "family": "Sathasivam",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kristopher",
+          "family": "Page",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0473-7128",
+          "authenticated-orcid": false,
+          "given": "Frances L.",
+          "family": "Heale",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Claudio",
+          "family": "Pettinari",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1788-6971",
+          "authenticated-orcid": false,
+          "given": "Claire J.",
+          "family": "Carmalt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ivan P.",
+          "family": "Parkin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            17
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            17
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1038/s41598-019-43386-1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                17
+              ]
+            ],
+            "date-time": "2019-05-17T00:00:00Z",
+            "timestamp": 1558051200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2019,
+                5,
+                17
+              ]
+            ],
+            "date-time": "2019-05-17T00:00:00Z",
+            "timestamp": 1558051200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41598-019-43386-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-019-43386-1",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-019-43386-1.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1038/s41598-022-06220-9": {
+      "DOI": "10.1038/s41598-022-06220-9",
+      "title": [
+        "Efficient oil–water separation coating with robust superhydrophobicity and high transparency"
+      ],
+      "author": [
+        {
+          "given": "Baiyi",
+          "family": "Chen",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rongrong",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hexuan",
+          "family": "Fu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jiadai",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yuan",
+          "family": "Jing",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Guohe",
+          "family": "Xu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Bin",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xu",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            9
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            2,
+            9
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1038/s41598-022-06220-9",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                9
+              ]
+            ],
+            "date-time": "2022-02-09T00:00:00Z",
+            "timestamp": 1644364800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                2,
+                9
+              ]
+            ],
+            "date-time": "2022-02-09T00:00:00Z",
+            "timestamp": 1644364800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "relation": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.21203/rs.3.rs-930057/v1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/s41598-022-06220-9.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-022-06220-9",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/s41598-022-06220-9.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1038/srep19178": {
+      "DOI": "10.1038/srep19178",
+      "title": [
+        "Transparent superwetting nanofilms with enhanced durability at model physiological condition"
+      ],
+      "author": [
+        {
+          "given": "Sunghee",
+          "family": "Hwangbo",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jiwoong",
+          "family": "Heo",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Xiangde",
+          "family": "Lin",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Moonhyun",
+          "family": "Choi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Jinkee",
+          "family": "Hong",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Scientific Reports"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2016,
+            1,
+            14
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2016,
+            1,
+            14
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1038/srep19178",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                1,
+                14
+              ]
+            ],
+            "date-time": "2016-01-14T00:00:00Z",
+            "timestamp": 1452729600000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2016,
+                1,
+                14
+              ]
+            ],
+            "date-time": "2016-01-14T00:00:00Z",
+            "timestamp": 1452729600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.nature.com/articles/srep19178.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/srep19178",
+          "content-type": "text/html",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://www.nature.com/articles/srep19178.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1063/1.4889849": {
+      "DOI": "10.1063/1.4889849",
+      "title": [
+        "A two-in-one superhydrophobic and anti-reflective nanodevice in the grey cicada <i>Cicada orni</i> (Hemiptera)"
+      ],
+      "author": [
+        {
+          "given": "Louis",
+          "family": "Dellieu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "University of Namur (FUNDP) Research Center in Physics of Matter and Radiation (PMR), Department of Physics, , 61 rue de Bruxelles, B-5000 Namur, Belgium"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Michaël",
+          "family": "Sarrazin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Namur (FUNDP) Research Center in Physics of Matter and Radiation (PMR), Department of Physics, , 61 rue de Bruxelles, B-5000 Namur, Belgium"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Priscilla",
+          "family": "Simonis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Namur (FUNDP) Research Center in Physics of Matter and Radiation (PMR), Department of Physics, , 61 rue de Bruxelles, B-5000 Namur, Belgium"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Olivier",
+          "family": "Deparis",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Namur (FUNDP) Research Center in Physics of Matter and Radiation (PMR), Department of Physics, , 61 rue de Bruxelles, B-5000 Namur, Belgium"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jean Pol",
+          "family": "Vigneron",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "University of Namur (FUNDP) Research Center in Physics of Matter and Radiation (PMR), Department of Physics, , 61 rue de Bruxelles, B-5000 Namur, Belgium"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Journal of Applied Physics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2014,
+            7,
+            11
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2014,
+            7,
+            11
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            7,
+            14
+          ]
+        ]
+      },
+      "publisher": "AIP Publishing",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1063/1.4889849",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.4889849/15142446/024701_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://pubs.aip.org/aip/jap/article-pdf/doi/10.1063/1.4889849/15142446/024701_1_online.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1073/pnas.1210770110": {
+      "DOI": "10.1073/pnas.1210770110",
+      "title": [
+        "Self-cleaning of superhydrophobic surfaces by self-propelled jumping condensate"
+      ],
+      "author": [
+        {
+          "given": "Katrina M.",
+          "family": "Wisdom",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering and Materials Science, Duke University, Durham, NC 27708; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jolanta A.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Marine and Tropical Biology, James Cook University, Townsville, QLD 4811, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaopeng",
+          "family": "Qu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering and Materials Science, Duke University, Durham, NC 27708; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Fangjie",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering and Materials Science, Duke University, Durham, NC 27708; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gregory S.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Marine and Tropical Biology, James Cook University, Townsville, QLD 4811, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chuan-Hua",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering and Materials Science, Duke University, Durham, NC 27708; and"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Proceedings of the National Academy of Sciences"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2013,
+            4,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2013,
+            4,
+            29
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2013,
+            5,
+            14
+          ]
+        ]
+      },
+      "publisher": "National Academy of Sciences",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1073/pnas.1210770110",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://pnas.org/doi/pdf/10.1073/pnas.1210770110",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1088/1748-3182/6/2/026003": {
+      "DOI": "10.1088/1748-3182/6/2/026003",
+      "title": [
+        "A study of the anti-reflection efficiency of natural nano-arrays of varying sizes"
+      ],
+      "author": [
+        {
+          "given": "Mingxia",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aiping",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongmei",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gregory S",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jolanta A",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Bioinspiration &amp; Biomimetics"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2011,
+            4,
+            4
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2011,
+            4,
+            4
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2011,
+            6,
+            1
+          ]
+        ]
+      },
+      "publisher": "IOP Publishing",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1088/1748-3182/6/2/026003",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": null
+    },
+    "10.1242/jeb.033373": {
+      "DOI": "10.1242/jeb.033373",
+      "title": [
+        "Wetting properties on nanostructured surfaces of cicada wings"
+      ],
+      "author": [
+        {
+          "given": "Mingxia",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Zoological Systematics and Evolution, Institute of Zoology,Chinese Academy of Sciences, Beijing 100101, China"
+            },
+            {
+              "name": "Graduate School of Chinese Academy of Sciences, Beijing 100039, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gregory S.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School Of Pharmacy And Molecular Sciences, James Cook University, Townsville,Qld 4811, Australia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongmei",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Chemistry and Environment, Beijing University of Aeronautics and Astronautics, Beijing 100191, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jolanta A.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Graduate School of Chinese Academy of Sciences, Beijing 100039, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aiping",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Zoological Systematics and Evolution, Institute of Zoology,Chinese Academy of Sciences, Beijing 100101, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Journal of Experimental Biology"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2009,
+            10,
+            1
+          ]
+        ]
+      },
+      "published-online": null,
+      "published-print": {
+        "date-parts": [
+          [
+            2009,
+            10,
+            1
+          ]
+        ]
+      },
+      "publisher": "The Company of Biologists",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1242/jeb.033373",
+      "license": null,
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "http://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "http://journals.biologists.com/jeb/article-pdf/212/19/3148/1419872/3148.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.1371/journal.pone.0035056": {
+      "DOI": "10.1371/journal.pone.0035056",
+      "title": [
+        "Influence of Cuticle Nanostructuring on the Wetting Behaviour/States on Cicada Wings"
+      ],
+      "author": [
+        {
+          "given": "Mingxia",
+          "family": "Sun",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aiping",
+          "family": "Liang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Gregory S.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jolanta A.",
+          "family": "Watson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yongmei",
+          "family": "Zheng",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jie",
+          "family": "Ju",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Jiang",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "PLoS ONE"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            20
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2012,
+            4,
+            20
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "Public Library of Science (PLoS)",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.1371/journal.pone.0035056",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2012,
+                4,
+                20
+              ]
+            ],
+            "date-time": "2012-04-20T00:00:00Z",
+            "timestamp": 1334880000000
+          },
+          "content-version": "unspecified",
+          "delay-in-days": 0,
+          "URL": "http://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "http://dx.plos.org/10.1371/journal.pone.0035056",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.3390/app13031707": {
+      "DOI": "10.3390/app13031707",
+      "title": [
+        "Simple, Scalable Route to Produce Transparent Superhydrophobic/Hydrophilic Film Surfaces"
+      ],
+      "author": [
+        {
+          "given": "Shroq",
+          "family": "AlZadjali",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3645-2992",
+          "authenticated-orcid": false,
+          "given": "Zineb",
+          "family": "Matouk",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Abdulla",
+          "family": "AlShehhi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2516-7638",
+          "authenticated-orcid": false,
+          "given": "Nitul",
+          "family": "Rajput",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Meriam",
+          "family": "Mohammedture",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Monserrat",
+          "family": "Guttierrez",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Advanced Materials Research Center, Technology Innovation Institute, Accelerator 2 Building, on Plot M12, Masdar City, Abu Dhabi P.O. Box 9639, United Arab Emirates"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Applied Sciences"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            29
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            29
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.3390/app13031707",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2023,
+                1,
+                29
+              ]
+            ],
+            "date-time": "2023-01-29T00:00:00Z",
+            "timestamp": 1674950400000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/2076-3417/13/3/1707/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.3390/coatings11030338": {
+      "DOI": "10.3390/coatings11030338",
+      "title": [
+        "Research on a Superhydrophobic Coating of Highly Transparent Wear-Resistant Inorganic/Organic Silicon Composite Resin"
+      ],
+      "author": [
+        {
+          "given": "Yanze",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Materials Science and Engineering, Beijing University of Chemical Technology, Beijing 016040, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Coatings"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            3,
+            16
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2021,
+            3,
+            16
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.3390/coatings11030338",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2021,
+                3,
+                16
+              ]
+            ],
+            "date-time": "2021-03-16T00:00:00Z",
+            "timestamp": 1615852800000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/2079-6412/11/3/338/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.3390/coatings15101160": {
+      "DOI": "10.3390/coatings15101160",
+      "title": [
+        "Synergistic ATO/SiO2 Composite Coatings for Transparent Superhydrophobic and Thermal-Insulating Performance"
+      ],
+      "author": [
+        {
+          "given": "Guodong",
+          "family": "Qin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Aviation, Inner Mongolia University of Technology, 49 Aimin Street, Xincheng District, Hohhot 010051, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Aviation, Inner Mongolia University of Technology, 49 Aimin Street, Xincheng District, Hohhot 010051, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qier",
+          "family": "An",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Aviation, Inner Mongolia University of Technology, 49 Aimin Street, Xincheng District, Hohhot 010051, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Coatings"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            4
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            4
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.3390/coatings15101160",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                10,
+                4
+              ]
+            ],
+            "date-time": "2025-10-04T00:00:00Z",
+            "timestamp": 1759536000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/2079-6412/15/10/1160/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.3390/ma18245601": {
+      "DOI": "10.3390/ma18245601",
+      "title": [
+        "Concertation of Anti-Reflective, Superhydrophobic Surface Based on Rational Assembly of Dual-Size Silica"
+      ],
+      "author": [
+        {
+          "given": "Lu",
+          "family": "Xu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "China Helicopter Research and Development Institute, Jingdezhen 333001, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lei",
+          "family": "Niu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Materials Low-Carbon Recycling, College of Materials Science and Engineering, Beijing University of Technology, Beijing 100124, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Shuqun",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Materials Low-Carbon Recycling, College of Materials Science and Engineering, Beijing University of Technology, Beijing 100124, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ting",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Materials Low-Carbon Recycling, College of Materials Science and Engineering, Beijing University of Technology, Beijing 100124, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9186-9419",
+          "authenticated-orcid": false,
+          "given": "Junshu",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Materials Low-Carbon Recycling, College of Materials Science and Engineering, Beijing University of Technology, Beijing 100124, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jianbo",
+          "family": "Ai",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "China Helicopter Research and Development Institute, Jingdezhen 333001, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0114-9080",
+          "authenticated-orcid": false,
+          "given": "Yongli",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Materials Low-Carbon Recycling, College of Materials Science and Engineering, Beijing University of Technology, Beijing 100124, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Materials"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            12
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.3390/ma18245601",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2025,
+                12,
+                12
+              ]
+            ],
+            "date-time": "2025-12-12T00:00:00Z",
+            "timestamp": 1765497600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/1996-1944/18/24/5601/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    },
+    "10.3390/polym16131876": {
+      "DOI": "10.3390/polym16131876",
+      "title": [
+        "Transparent Superhydrophobic and Self-Cleaning Coating"
+      ],
+      "author": [
+        {
+          "given": "Binbin",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Advanced Marine Materials, Key Laboratory of Marine Environmental Corrosion and Bio-Fouling, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiaochen",
+          "family": "Xue",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Advanced Marine Materials, Key Laboratory of Marine Environmental Corrosion and Bio-Fouling, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            },
+            {
+              "name": "University of Chinese Academy of Sciences, Beijing 100049, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lixia",
+          "family": "Zhao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Advanced Marine Materials, Key Laboratory of Marine Environmental Corrosion and Bio-Fouling, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Baorong",
+          "family": "Hou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Key Laboratory of Advanced Marine Materials, Key Laboratory of Marine Environmental Corrosion and Bio-Fouling, Institute of Oceanology, Chinese Academy of Sciences, Qingdao 266071, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Polymers"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            1
+          ]
+        ]
+      },
+      "published-print": null,
+      "publisher": "MDPI AG",
+      "type": "journal-article",
+      "URL": "https://doi.org/10.3390/polym16131876",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                7,
+                1
+              ]
+            ],
+            "date-time": "2024-07-01T00:00:00Z",
+            "timestamp": 1719792000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "relation": {},
+      "update-to": null,
+      "link": [
+        {
+          "URL": "https://www.mdpi.com/2073-4360/16/13/1876/pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ]
+    }
+  }
+}

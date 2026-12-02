@@ -1,0 +1,244 @@
+﻿table,field,type,description_zh,unit,allowed_values,missing,extraction_rule
+papers,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,doi,string/json,规范化DOI，去除网址前缀并转小写。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,title,string/json,原论文标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,authors_json,string/json,作者数组的JSON。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,year,integer,发表年份。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,journal,string/json,期刊名称。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,url,string/json,原论文DOI或出版商链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,fulltext_status,string/json,全文实际访问状态；元数据可访问不代表全文可访问。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,si_status,string/json,Supporting Information实际取得状态。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,license,string/json,来源声明的许可信息；未知不推定可再发布或训练。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,paper_type,string/json,original_research/review/unknown；综述用于发现原始论文。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,screening_status,string/json,试运行筛选状态；非同行人工验证状态。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,notes,string/json,访问障碍、范围与其他原文说明。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,raw_file,string/json,原始证据JSON相对路径。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+papers,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,sample_label,string/json,原文样品名称或编号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,sample_entity_type,string/json,样品实体粒度，如配方、材料类型或明确单个试件；防止配方记录数误作试件数。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,physical_specimen_count,integer,原文明确的独立物理试件数；未知为NA，不从液滴位置或测量次数推算。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,dependence_group,string/json,同源或依赖样品分组；后续统计与切分应考虑。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,origin,string/json,天然生物/人工材料/未知。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,substrate,string/json,基底材料。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,substrate_chemistry,string/json,基底化学组成。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,microstructure_material,string/json,微米结构材料。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,nanostructure_material,string/json,纳米结构材料。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,coating_material,string/json,涂层材料。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,coating_thickness_nm,number,涂层厚度nm。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,substrate_thickness_nm,number,基底厚度nm；原始值及原始单位见provenance/raw JSON。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,substrate_initial_transmittance,number,裸基底透过率，缺少条件时保留而不参与目标合并。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,refractive_index,number,材料折射率。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,extinction_coefficient,number,材料消光系数。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,optical_constants_wavelength_nm,number,折射率与消光系数对应波长nm。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,intrinsic_contact_angle,number,平坦同化学组成表面本征角；不得用粗糙表观接触角替代。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,structure_description,string/json,原始微纳结构文字描述。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,structure_tags_json,string/json,允许多标签，不强制单一结构类别。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,spatial_relationship,string/json,微纳空间关系分类；保留structure_description及多标签。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,chemistry_description,string/json,原始表面化学组成描述。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,fluorinated,string/json,是否含氟；未知为NA；不据此推断表面自由能。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,modifier,string/json,改性试剂名称。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,fabrication_description,string/json,原始制备方法描述。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+samples,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,Structure_ID,string/json,结构长表记录稳定ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,scale,string/json,micro/nano/multi/unknown；不同尺度独立记录。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,parameter,string/json,长表参数名称，允许词表外原文参数并保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,structure_type,string/json,结构形状，如颗粒、柱、锥、孔、纤维。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,value_original,string/json,原文原始值；区间/符号/文本按原样保存，不强制解析。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,value_standard,number,仅在原值为有限数值且单位可规范化时保存；不填补缺失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,distribution_json,string/json,原文尺寸分布或统计描述。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,extraction_method,string/json,manual_evidence_import / pdf_candidate / calibrated_digitization等。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,confidence,string/json,整理者记录的证据置信度，不等同于人工审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,normalization_status,string/json,normalized/non_numeric/unit_missing/unit_not_converted。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+structures,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,Chemistry_ID,string/json,化学长表记录稳定ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,parameter,string/json,长表参数名称，允许词表外原文参数并保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,value_original,string/json,原文原始值；区间/符号/文本按原样保存，不强制解析。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,value_standard,number,仅在原值为有限数值且单位可规范化时保存；不填补缺失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,method,string/json,测试、计算或加工方法。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+chemistry,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,Fabrication_ID,string/json,制备步骤参数记录稳定ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,step,string/json,制备步骤顺序或原文编号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,method,string/json,测试、计算或加工方法。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,parameter,string/json,长表参数名称，允许词表外原文参数并保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,value_original,string/json,原文原始值；区间/符号/文本按原样保存，不强制解析。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,value_standard,number,仅在原值为有限数值且单位可规范化时保存；不填补缺失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+fabrication,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,Measurement_ID,string/json,独立测量ID；条件、原始值及来源共同确定，不平均多次测量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,property,string/json,测量指标规范名，原始名称保留在extra_json。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,value_original,string/json,原文原始值；区间/符号/文本按原样保存，不强制解析。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,value_standard,number,仅在原值为有限数值且单位可规范化时保存；不填补缺失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,qualifier,string/json,约等于/大于/小于等限定符；非精确数不当作精确目标。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,uncertainty,string/json,原文测量不确定度；与标准差分开保存。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,standard_deviation,string/json,原文标准差；不从误差条未经说明反算。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,replicates,integer,原文重复实验次数。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,wavelength_nm,number,单一测试波长，nm；不能与波段平均值混合。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,band_nm,string/json,测试波段原文定义，JSON数组或文本；不同波段单独保存。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,definition,string/json,指标原文定义，如总透过率、镜面透过率、可见光平均值。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,liquid,string/json,测试液体原文名称；不把其他液体接触角视为WCA。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,droplet_volume_ul,number,液滴体积，uL；原文未报告则NA。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,substrate_thickness_nm,number,基底厚度nm；原始值及原始单位见provenance/raw JSON。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,bare_substrate_normalized,string/json,是否按裸基底归一化；未知不设为false。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,method,string/json,测试、计算或加工方法。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,condition,string/json,同一样品测量状态，如初始或耐久处理后；未明确状态不纳入宽表目标。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,original_sample_label,string/json,原始提取/原文样品标签；合并同一物理材料的状态记录时保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,conditions_json,string/json,波长、环境、液体、基底与耐久测试等未展开条件。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,wetting_state_evidence_type,string/json,润湿态证据分类；静态接触角>150°不自动推断Cassie。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,extraction_method,string/json,manual_evidence_import / pdf_candidate / calibrated_digitization等。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,confidence,string/json,整理者记录的证据置信度，不等同于人工审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,normalization_status,string/json,normalized/non_numeric/unit_missing/unit_not_converted。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+optical_properties,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,Measurement_ID,string/json,独立测量ID；条件、原始值及来源共同确定，不平均多次测量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,property,string/json,测量指标规范名，原始名称保留在extra_json。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,value_original,string/json,原文原始值；区间/符号/文本按原样保存，不强制解析。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,value_standard,number,仅在原值为有限数值且单位可规范化时保存；不填补缺失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,qualifier,string/json,约等于/大于/小于等限定符；非精确数不当作精确目标。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,uncertainty,string/json,原文测量不确定度；与标准差分开保存。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,standard_deviation,string/json,原文标准差；不从误差条未经说明反算。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,replicates,integer,原文重复实验次数。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,wavelength_nm,number,单一测试波长，nm；不能与波段平均值混合。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,band_nm,string/json,测试波段原文定义，JSON数组或文本；不同波段单独保存。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,definition,string/json,指标原文定义，如总透过率、镜面透过率、可见光平均值。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,liquid,string/json,测试液体原文名称；不把其他液体接触角视为WCA。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,droplet_volume_ul,number,液滴体积，uL；原文未报告则NA。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,substrate_thickness_nm,number,基底厚度nm；原始值及原始单位见provenance/raw JSON。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,bare_substrate_normalized,string/json,是否按裸基底归一化；未知不设为false。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,method,string/json,测试、计算或加工方法。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,condition,string/json,同一样品测量状态，如初始或耐久处理后；未明确状态不纳入宽表目标。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,original_sample_label,string/json,原始提取/原文样品标签；合并同一物理材料的状态记录时保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,conditions_json,string/json,波长、环境、液体、基底与耐久测试等未展开条件。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,wetting_state_evidence_type,string/json,润湿态证据分类；静态接触角>150°不自动推断Cassie。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,extraction_method,string/json,manual_evidence_import / pdf_candidate / calibrated_digitization等。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,confidence,string/json,整理者记录的证据置信度，不等同于人工审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,normalization_status,string/json,normalized/non_numeric/unit_missing/unit_not_converted。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+wetting_properties,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,Image_ID,string/json,整图及子图和样品映射的稳定图像记录ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,Figure_ID,string/json,原始整图ID；同图各子图共享本ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,modality,string/json,表征方法，如SEM、TEM、AFM、XPS。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,figure_label,string/json,原文整图编号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,subpanel,string/json,子图编号，防止混配不同样品。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,condition,string/json,同一样品测量状态，如初始或耐久处理后；未明确状态不纳入宽表目标。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,original_sample_label,string/json,原始提取/原文样品标签；合并同一物理材料的状态记录时保留。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,caption,string/json,原图注。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,scale_bar_length,string/json,原图比例尺实际长度。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,scale_bar_unit,string/json,比例尺实际单位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,scale_bar_nm,string/json,原图比例尺实际长度nm；不从图注猜测。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,magnification,string/json,原文放大倍率。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,resolution_px,string/json,图片实际像素分辨率。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,width_px,integer,原始图像宽度像素。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,height_px,integer,原始图像高度像素。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,view_direction,string/json,观察方向。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,structure_scale,string/json,图像反映的微/纳尺度。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,license,string/json,来源声明的许可信息；未知不推定可再发布或训练。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,original_path,string/json,已合法取得的原始图像相对路径；不覆盖。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,processed_path,string/json,子图或处理图相对路径。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,asset_status,string/json,reference_only仅索引；local_file为已实际取得本地文件。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,sample_match,string/json,原文图像与样品对应关系及证据；歧义进入人工审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,sample_match_confidence,number,图样匹配置信度0–1；不能代替审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,model_role,string/json,characterization_input或performance_label；性能照片禁止进入预测输入。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,model_input_allowed,string/json,只有人工审核、明确样品归属和许可均满足才可使用；本轮一律false。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+images,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,Spectrum_ID,string/json,独立谱线索引稳定ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,Measurement_ID,string/json,独立测量ID；条件、原始值及来源共同确定，不平均多次测量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,spectrum_type,string/json,透射/反射/XPS/FTIR/Raman等光谱类型。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,x_quantity,string/json,光谱横轴物理量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,x_unit,string/json,光谱横轴单位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,y_quantity,string/json,光谱纵轴物理量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,y_unit,string/json,光谱纵轴单位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,points_path,string/json,真实光谱点CSV相对路径；没有数据不能编造。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,point_count,integer,实际保存光谱点数量。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,license,string/json,来源声明的许可信息；未知不推定可再发布或训练。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+spectra,extra_json,string/json,完整原始对象；保留所有未映射字段，防止信息丢失。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,Provenance_ID,string/json,字段级来源记录稳定ID。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,Paper_ID,string/json,论文稳定唯一ID；优先使用规范化DOI的SHA256摘要，无DOI才使用规范化标题。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,Sample_ID,string/json,论文ID与原文样品编号共同构成的稳定ID；不同制备条件须使用不同sample_label。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,entity_table,string/json,被溯源记录所属表。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,entity_id,string/json,被溯源记录的主键。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,field_name,string/json,被溯源字段。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,value_original_json,string/json,该字段原始JSON值（包括布尔、数组或对象）。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,value_standard_json,string/json,规范化后字段值的JSON表示。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,unit_original,string/json,原文单位；保留原符号。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,unit_standard,string/json,规范化单位；长度nm、面积nm2、力N、表面能mJ/m2、压力Pa、角度degree。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,source_type,string/json,A直接报告；B图表数字化；C图像分析；D公式计算；E外部数据库；F待核推断。,见unit_standard/专名后缀,A|B|C|D|E|F,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,source_url,string/json,可核对原始出版物或证据页面链接。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,source_locator,string/json,原文页码、章节、图号/子图或表号/SI定位。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,evidence,string/json,支持该条数据的最小必要原文证据。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,extraction_method,string/json,manual_evidence_import / pdf_candidate / calibrated_digitization等。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,model_version,string/json,若使用LLM提取，记录实际模型版本；未使用为NA。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,extraction_rules,string/json,实际提取提示/规则或版本。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,uncertainty,string/json,原文测量不确定度；与标准差分开保存。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,standard_deviation,string/json,原文标准差；不从误差条未经说明反算。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,replicates,integer,原文重复实验次数。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,confidence,string/json,整理者记录的证据置信度，不等同于人工审核。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,review_status,string/json,本轮全部needs_human_review；不得被误用作人工验证后的训练数据。,见unit_standard/专名后缀,needs_human_review,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,missing_reason,string/json,缺失原因，默认not_reported_in_accessible_source；不得用0代替。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补
+provenance,raw_file,string/json,原始证据JSON相对路径。,见unit_standard/专名后缀,见 controlled_vocabulary.json 或原文保留值,CSV/Excel: NA；SQLite: NULL；JSON: null,保留原值与来源；条件不同不合并；缺失不插补

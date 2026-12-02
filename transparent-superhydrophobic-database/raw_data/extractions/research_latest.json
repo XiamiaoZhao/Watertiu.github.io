@@ -1,0 +1,37 @@
+{
+  "papers": [
+    {
+      "doi": "10.1016/j.matchemphys.2026.133016",
+      "title": "Transparent superhydrophobic composite coating via in-situ polymerization of modified hollow silica",
+      "authors": [
+        "Youting Rong",
+        "Benfeng Zhu",
+        "Sian Chen",
+        "Jingjing Yang",
+        "Jiatao Luo",
+        "Jie Zhu",
+        "Yumeng Yang",
+        "Zhao Zhang",
+        "Li Ren",
+        "Feifan Chang",
+        "Cuiping Ji",
+        "Li Jiang",
+        "Chen Xu",
+        "Lu Jin",
+        "Guoying Wei"
+      ],
+      "year": 2026,
+      "journal": "Materials Chemistry and Physics",
+      "url": "https://doi.org/10.1016/j.matchemphys.2026.133016",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0254058426010102",
+      "fulltext_status": "publisher_403_metadata_only",
+      "si_status": "not_accessed",
+      "license": "not_established",
+      "notes": "Latest-study candidate; publisher request returned 403. No experimental sample or numerical measurement extracted from search snippets.",
+      "samples": [],
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.matchemphys.2026.133016",
+      "metadata_verified": true,
+      "canonical_title": "Transparent superhydrophobic composite coating via in-situ polymerization of modified hollow silica"
+    }
+  ]
+}

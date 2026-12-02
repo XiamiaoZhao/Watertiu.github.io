@@ -1,0 +1,65 @@
+[
+  {
+    "sample_label": "S20_50",
+    "path": "spectra/digitized/ma18245601_fig3e_S20_50.csv",
+    "point_count": 95,
+    "plot_bounds_px": [
+      1429,
+      988,
+      2393,
+      1763
+    ],
+    "x_calibration": [
+      300,
+      800
+    ],
+    "y_calibration": [
+      0,
+      10
+    ],
+    "note": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+    "license": "CC BY 4.0"
+  },
+  {
+    "sample_label": "S20_70",
+    "path": "spectra/digitized/ma18245601_fig3e_S20_70.csv",
+    "point_count": 98,
+    "plot_bounds_px": [
+      1429,
+      988,
+      2393,
+      1763
+    ],
+    "x_calibration": [
+      300,
+      800
+    ],
+    "y_calibration": [
+      0,
+      10
+    ],
+    "note": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+    "license": "CC BY 4.0"
+  },
+  {
+    "sample_label": "S20_90",
+    "path": "spectra/digitized/ma18245601_fig3e_S20_90.csv",
+    "point_count": 98,
+    "plot_bounds_px": [
+      1429,
+      988,
+      2393,
+      1763
+    ],
+    "x_calibration": [
+      300,
+      800
+    ],
+    "y_calibration": [
+      0,
+      10
+    ],
+    "note": "Caption calls panel haze vs wavelength, but y-axis prints T_regular/T_total (%). Preserve ratio label; resolve this inconsistency before treating it as haze. Color-pixel median digitization at 5 nm spacing, 310–795 nm, no smoothing or interpolation; not author-supplied raw spectrum.",
+    "license": "CC BY 4.0"
+  }
+]

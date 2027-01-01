@@ -238,6 +238,225 @@
     "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:mVmsd5A6BfQC"
   },
   {
+    "id": "arxiv261244353",
+    "year": 2026,
+    "status": "preprint",
+    "title": "The (k+2,k)-problem of Brown, Erdős and Sós for even k",
+    "titleLatex": "The $(k+2,k)$-problem of Brown, Erd\\H{o}s and S\\'os for even $k$",
+    "authors": [
+      "C. Camelo",
+      "Yuanpei Wang",
+      "Xiamiao Zhao"
+    ],
+    "venue": "arXiv:2612.44353 · 2026",
+    "arxiv": "2612.44353",
+    "overview": {
+      "en": "Determines the leading term in the maximum size of a triple system in which every k triples span at least k+3 vertices, for every fixed even k ≥ 8. Gives the leading coefficients, a recurrence for multiples of twelve, and their rate of convergence.",
+      "zh": "对每个固定偶数 k ≥ 8，确定满足任意 k 个三元组至少覆盖 k+3 个顶点的三元组族的最大规模主项。给出相应主项系数，以及 k 为十二的倍数时系数的递推关系与收敛速度。"
+    },
+    "bibtex": "@misc{arxiv261244353,\n  author = {C. Camelo and Yuanpei Wang and Xiamiao Zhao},\n  title = {The $(k+2,k)$-problem of Brown, Erd\\H{o}s and S\\'os for even $k$},\n  year = {2026},\n  eprint = {2612.44353},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2612.44353}\n}",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://arxiv.org/abs/2612.44353",
+      "https://export.arxiv.org/api/query?id_list=2612.44353"
+    ],
+    "postedAt": "2026-12-28"
+  },
+  {
+    "id": "arxiv261232993",
+    "year": 2026,
+    "status": "preprint",
+    "title": "The inducibility of long cycles",
+    "titleLatex": "The inducibility of long cycles",
+    "authors": [
+      "Mei Lu",
+      "Haixiang Zhang",
+      "Xiamiao Zhao"
+    ],
+    "venue": "arXiv:2612.32993 · 2026",
+    "arxiv": "2612.32993",
+    "overview": {
+      "en": "Proves the Pippenger–Golumbic conjecture on cycle inducibility for all sufficiently long cycles. Establishes sharp finite-order bounds for general graphs and triangle-free graphs and characterizes equality in both settings.",
+      "zh": "对所有充分长的圈证明 Pippenger–Golumbic 关于圈的诱导密度的猜想。建立一般图及无三角形图中诱导圈数量的精确上界，并刻画两种情形下取等号的结构。"
+    },
+    "bibtex": "@misc{arxiv261232993,\n  author = {Mei Lu and Haixiang Zhang and Xiamiao Zhao},\n  title = {The inducibility of long cycles},\n  year = {2026},\n  eprint = {2612.32993},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2612.32993}\n}",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://arxiv.org/abs/2612.32993",
+      "https://export.arxiv.org/api/query?id_list=2612.32993"
+    ],
+    "postedAt": "2026-12-20",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:ZeXyd9-uunAC",
+    "scholarRecords": [
+      {
+        "title": "The inducibility of long cycles",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:ZeXyd9-uunAC"
+      }
+    ]
+  },
+  {
+    "id": "arxiv261224129",
+    "year": 2026,
+    "status": "preprint",
+    "title": "Bipartite Turán numbers without asymptotic leading coefficients",
+    "titleLatex": "Bipartite Tur\\'an numbers without asymptotic leading coefficients",
+    "authors": [
+      "Liying Kang",
+      "Yuanpei Wang",
+      "Xiamiao Zhao"
+    ],
+    "venue": "arXiv:2612.24129 · 2026",
+    "arxiv": "2612.24129",
+    "overview": {
+      "en": "Constructs infinitely many bipartite graphs whose Turán numbers have order n^(3/2) but no asymptotic leading coefficient, disproving the Erdős–Simonovits conjecture in this form. Determines the exact limit superior of the normalized Turán numbers and characterizes the sequences attaining it asymptotically.",
+      "zh": "构造无穷多个 Turán 数为 n^(3/2) 阶、但不存在渐近主项系数的二部图，从而否定这一形式的 Erdős–Simonovits 猜想。确定相应归一化 Turán 数的精确上极限，并刻画渐近达到上极限的序列。"
+    },
+    "bibtex": "@misc{arxiv261224129,\n  author = {Liying Kang and Yuanpei Wang and Xiamiao Zhao},\n  title = {Bipartite Tur\\'an numbers without asymptotic leading coefficients},\n  year = {2026},\n  eprint = {2612.24129},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2612.24129}\n}",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://arxiv.org/abs/2612.24129",
+      "https://export.arxiv.org/api/query?id_list=2612.24129"
+    ],
+    "postedAt": "2026-12-15",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:7PzlFSSx8tAC",
+    "scholarRecords": [
+      {
+        "title": "Bipartite Tur\\'an numbers without asymptotic leading coefficients",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:7PzlFSSx8tAC"
+      }
+    ]
+  },
+  {
+    "id": "arxiv261235800",
+    "year": 2026,
+    "status": "preprint",
+    "title": "List-color function thresholds for K₂,ₜ and general graphs",
+    "titleLatex": "List-color function thresholds for $K_{2,t}$ and general graphs",
+    "authors": [
+      "Xiamiao Zhao",
+      "Xuyang Yan",
+      "Mei Lu"
+    ],
+    "venue": "arXiv:2612.35800 · 2026",
+    "arxiv": "2612.35800",
+    "overview": {
+      "en": "Determines the list-color function threshold of K₂,ₜ to within one integer and obtains an exact formula for almost all t. Uses generating polynomials to establish threshold bounds for more general graphs, including an asymptotically tight order in terms of the number of edges.",
+      "zh": "将 K₂,ₜ 的列表染色函数阈值确定到相差至多一个整数的范围，并对几乎所有 t 给出精确公式。利用生成多项式建立一般图的阈值界，并确定以边数衡量的最大阈值的渐近阶。"
+    },
+    "bibtex": "@misc{arxiv261235800,\n  author = {Xiamiao Zhao and Xuyang Yan and Mei Lu},\n  title = {List-color function thresholds for $K_{2,t}$ and general graphs},\n  year = {2026},\n  eprint = {2612.35800},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2612.35800}\n}",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://arxiv.org/abs/2612.35800",
+      "https://export.arxiv.org/api/query?id_list=2612.35800"
+    ],
+    "postedAt": "2026-12-11",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:IWHjjKOFINEC",
+    "scholarRecords": [
+      {
+        "title": "List-color function thresholds for  and general graphs",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:IWHjjKOFINEC"
+      }
+    ]
+  },
+  {
+    "id": "hexagon261200389",
+    "year": 2026,
+    "status": "preprint",
+    "title": "A Turán number with no asymptotic leading coefficient",
+    "authors": [
+      "Yuanpei Wang",
+      "Xiamiao Zhao"
+    ],
+    "venue": "Hexagon:2612.00389v1 · 2026",
+    "preprintUrl": "https://hexagonmath.org/2612.00389v1",
+    "preprintLabel": "Hexagon",
+    "pdf": "https://hexagonmath.org/pdf/2612.00389v1",
+    "overview": {
+      "en": "Exhibits a two-graph forbidden family whose Turán number grows on the n^(3/2) scale without a limiting leading constant.",
+      "zh": "构造由两个二部图组成的禁用族，其 Turán 数为 n^(3/2) 阶，但相应归一化极值数不收敛。"
+    },
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:dhFuZR0502QC",
+    "scholarRecords": [
+      {
+        "title": "A Turán number with no asymptotic leading coefficient",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:dhFuZR0502QC"
+      }
+    ],
+    "hexagon": "2612.00389",
+    "postedAt": "2026-12-04",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://hexagonmath.org/2612.00389v1",
+      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:dhFuZR0502QC"
+    ],
+    "bibtex": "@misc{hexagon261200389,\n  author = {Yuanpei Wang and Xiamiao Zhao},\n  title = {A Tur\\'an number with no asymptotic leading coefficient},\n  year = {2026},\n  howpublished = {Hexagon preprint 2612.00389v1},\n  url = {https://hexagonmath.org/2612.00389v1}\n}"
+  },
+  {
+    "id": "arxiv261225514",
+    "year": 2026,
+    "status": "preprint",
+    "title": "Extremal Gain of Graph Copies under Random Completion",
+    "titleLatex": "Extremal Gain of Graph Copies under Random Completion",
+    "authors": [
+      "Xiamiao Zhao",
+      "Yuanpei Wang",
+      "Junpeng Zhou"
+    ],
+    "venue": "arXiv:2612.25514 · 2026",
+    "arxiv": "2612.25514",
+    "overview": {
+      "en": "Studies the maximum expected gain in copies of a fixed graph when missing edges are added independently at random. Establishes endpoint principles and a graphon variational formulation, with exact extremal results for several graph families.",
+      "zh": "研究独立随机补入缺失边后，固定图的子图拷贝数的最大期望增量。建立端点原理与图极限变分表达，并对若干图族给出精确的极值结果。"
+    },
+    "bibtex": "@misc{arxiv261225514,\n  author = {Xiamiao Zhao and Yuanpei Wang and Junpeng Zhou},\n  title = {Extremal Gain of Graph Copies under Random Completion},\n  year = {2026},\n  eprint = {2612.25514},\n  archivePrefix = {arXiv},\n  primaryClass = {math.CO},\n  url = {https://arxiv.org/abs/2612.25514}\n}",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://arxiv.org/abs/2612.25514",
+      "https://export.arxiv.org/api/query?id_list=2612.25514"
+    ],
+    "postedAt": "2026-12-03",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:L8Ckcad2t8MC",
+    "scholarRecords": [
+      {
+        "title": "Extremal Gain of Graph Copies under Random Completion",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:L8Ckcad2t8MC"
+      }
+    ]
+  },
+  {
+    "id": "hexagon261200292",
+    "year": 2026,
+    "status": "preprint",
+    "title": "A counterexample to the Erdős–Simonovits conjecture on short odd cycles",
+    "authors": [
+      "Yuanpei Wang",
+      "Xiamiao Zhao"
+    ],
+    "venue": "Hexagon:2612.00292v1 · 2026",
+    "preprintUrl": "https://hexagonmath.org/2612.00292v1",
+    "preprintLabel": "Hexagon",
+    "pdf": "https://hexagonmath.org/pdf/2612.00292v1",
+    "overview": {
+      "en": "Separates short odd-cycle restrictions from bipartiteness for a finite forbidden family, and gives a positive result for connected forbidden graphs with linear bipartite extremal growth.",
+      "zh": "针对有限禁用图族，构造禁用短奇圈与要求二部图时极值数存在渐近差异的例子，并证明禁用图均连通且二部极值数线性增长时的正面结果。"
+    },
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:QIV2ME_5wuYC",
+    "scholarRecords": [
+      {
+        "title": "A counterexample to the Erdős–Simonovits conjecture on short odd cycles",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:QIV2ME_5wuYC"
+      }
+    ],
+    "hexagon": "2612.00292",
+    "postedAt": "2026-12-03",
+    "verifiedAt": "2027-01-01",
+    "sources": [
+      "https://hexagonmath.org/2612.00292v1",
+      "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=CRjqCMsAAAAJ&pagesize=100&citation_for_view=CRjqCMsAAAAJ:QIV2ME_5wuYC"
+    ],
+    "bibtex": "@misc{hexagon261200292,\n  author = {Yuanpei Wang and Xiamiao Zhao},\n  title = {A counterexample to the Erd\\H{o}s--Simonovits conjecture on short odd cycles},\n  year = {2026},\n  howpublished = {Hexagon preprint 2612.00292v1},\n  url = {https://hexagonmath.org/2612.00292v1}\n}"
+  },
+  {
     "id": "zhan2026fork",
     "year": 2026,
     "status": "preprint",

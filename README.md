@@ -9,7 +9,7 @@ Website: https://xiamiaozhao.github.io/Watertiu.github.io/
 - Chinese / English language switching (English by default)
 - Research interests, education, research visit, honors, and academic contact
 - Personal portrait and a concise introduction
-- Eight published papers and 25 preprints / manuscripts (one marked withdrawn)
+- Eight published papers and 32 preprints / manuscripts (one marked withdrawn)
 - Paper filters, short research overviews, journal / arXiv links, and BibTeX citations
 - Responsive layout, keyboard navigation, and print styles
 - A bilingual CV studio for mathematics faculty applications and LLM research internships
@@ -29,14 +29,15 @@ The workflow in `.github/workflows/static.yml` publishes to GitHub Pages when th
 
 ## Content sources
 
-Education, research visit and honors were supplied in the owner's 2026 scholarship application. The portrait was supplied by the owner. Academic contact is from the author's public arXiv paper [2608.04615](https://arxiv.org/abs/2608.04615). Paper metadata was checked against the full Google Scholar profile, arXiv author records, and journal / DOI metadata on December 1, 2026.
+Education, research visit and honors were supplied in the owner's 2026 scholarship application. The portrait was supplied by the owner. Academic contact is from the author's public arXiv paper [2608.04615](https://arxiv.org/abs/2608.04615). Paper metadata was checked against the full Google Scholar profile, arXiv author records, and journal / DOI metadata on January 1, 2027.
 
-All 35 records on the owner’s [Google Scholar profile](https://scholar.google.com/citations?user=CRjqCMsAAAAJ&pagesize=100) are represented by 33 distinct works: eight published papers and 25 preprints / manuscripts, including one withdrawn record. The duplicate Scholar records for the edge-pancyclic paper and arXiv:2608.17134 are merged. Each Scholar record remains associated with its work in `assets/publications.json`.
+All 41 records on the owner’s [Google Scholar profile](https://scholar.google.com/citations?user=CRjqCMsAAAAJ&pagesize=100) are represented by 39 distinct works. One additional work, arXiv:2612.44353, is listed from the arXiv author record. The homepage therefore contains 40 works: eight published papers and 32 preprints / manuscripts, including one withdrawn record. The duplicate Scholar records for the edge-pancyclic paper and arXiv:2608.17134 are merged. Each Scholar record remains associated with its work in `assets/publications.json`.
 
 The two Berge-matching journal articles are distinct works: DOI `10.1016/j.disc.2026.115403` has Yichen Wang as first author; DOI `10.1016/j.disc.2026.115540` has Xiamiao Zhao as first author and cites the former article. arXiv:2510.05422v1 is an earlier combined manuscript; its later version corresponds to the first article. The second article therefore uses a version-specific `relatedPreprint` link rather than the first article’s canonical arXiv identity. Do not merge these two published works by their shared earlier arXiv number.
 
 arXiv:2601.09500 is explicitly marked withdrawn following the author’s notice dated February 28, 2026; its latest PDF link is suppressed. Its result is covered by Dániel Gerbner’s DOI `10.1016/j.ejc.2024.104071`, which is a reference, not a Zhao-authored publication. arXiv:2607.04357 is covered by the already listed arXiv:2607.10779; the latter retains its current arXiv v2 title, *Counting Cycles in Graphs with Bounded Circumference*. The Scholar-listed manuscript *Cycles are Turán-Good* retains its public PDF link and unspecified year.
 
-The December check found no new arXiv identifiers. All 31 author-search records and all 35 Scholar rows were read; 24 active or withdrawn arXiv preprint entries were checked for journal references and author order. Crossref’s first 100 author-query results contained eight exact-author journal articles and two SSRN posted-content records; the latter were not promoted to publications.
+The January check read all 41 Scholar rows and all 36 arXiv author records. Seven new preprints were added: arXiv:2612.44353, 2612.32993, 2612.24129, 2612.35800 and 2612.25514, plus Hexagon:2612.00389 and 2612.00292. The two Hexagon papers have distinct statements and author lists from the bipartite leading-coefficient paper; they are retained separately. The introduction and reference [12] of [arXiv:2612.24129](https://arxiv.org/html/2612.24129v1) explicitly cite Hexagon:2612.00389 as the earlier finite-family result. Primary-source posting dates supply their 2026 years, including the Scholar row without a year. No new formal journal publication was confirmed; the eight published records and the published-only PDF selection are unchanged. Crossref posted-content records are not treated as journal publications.
 
 The original `2.html` page remains available.
+
